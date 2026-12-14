@@ -142,7 +142,7 @@
   {
     "nombre_entidad": "AGENCIA LOGISTICA DE LAS FUERZAS MILITARES",
     "total_contratos": 3399,
-    "valor_total": 3992168879445.7803,
+    "valor_total": 3992168879445.78,
     "valor_promedio": 1174512762.4141748,
     "sector": "defensa"
   },
@@ -162,9 +162,9 @@
   },
   {
     "nombre_entidad": "GOBERNACION DEL DEPARTAMENTO DEL CESAR",
-    "total_contratos": 1265,
-    "valor_total": 3891304205979.95,
-    "valor_promedio": 3076129807.098775,
+    "total_contratos": 1266,
+    "valor_total": 3892856296284.3,
+    "valor_promedio": 3074925984.426777,
     "sector": "Servicio Público"
   },
   {
@@ -267,16 +267,16 @@
   },
   {
     "nombre_entidad": "MINISTERIO DE SALUD Y PROTECCIÓN SOCIAL",
-    "total_contratos": 482,
-    "valor_total": 2878802090741.77,
-    "valor_promedio": 5972618445.522345,
+    "total_contratos": 489,
+    "valor_total": 2880904947698.77,
+    "valor_promedio": 5891421160.93818,
     "sector": "Salud y Protección Social"
   },
   {
     "nombre_entidad": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR; LA CIENCIA Y LA TECNOLOGÍA; ATENEA",
-    "total_contratos": 289,
-    "valor_total": 2875725816565.22,
-    "valor_promedio": 9950608361.817371,
+    "total_contratos": 292,
+    "valor_total": 2876456348865.22,
+    "valor_promedio": 9850877907.072672,
     "sector": "Educación Nacional"
   },
   {
@@ -406,6 +406,13 @@
     "sector": "Salud y Protección Social"
   },
   {
+    "nombre_entidad": "Agencia Nacional De Infraestructura - ANI",
+    "total_contratos": 226,
+    "valor_total": 1895384232860.7,
+    "valor_promedio": 8386655897.613716,
+    "sector": "Transporte"
+  },
+  {
     "nombre_entidad": "GOBERNACIÓN DEL CAUCA",
     "total_contratos": 1618,
     "valor_total": 1894451158887.29,
@@ -418,13 +425,6 @@
     "valor_total": 1892914722879.4,
     "valor_promedio": 4036065507.2055435,
     "sector": "defensa"
-  },
-  {
-    "nombre_entidad": "Agencia Nacional De Infraestructura - ANI",
-    "total_contratos": 220,
-    "valor_total": 1884892378687.7,
-    "valor_promedio": 8567692630.398636,
-    "sector": "Transporte"
   },
   {
     "nombre_entidad": "DEPARTAMENTO DE CORDOBA",
@@ -442,9 +442,9 @@
   },
   {
     "nombre_entidad": "SECRETARIA DISTRITAL DE SEGURIDAD; CONVIVENCIA Y JUSTICIA",
-    "total_contratos": 642,
-    "valor_total": 1840913844256.29,
-    "valor_promedio": 2867467047.1281776,
+    "total_contratos": 648,
+    "valor_total": 1843759111048.29,
+    "valor_promedio": 2845307270.13625,
     "sector": "No aplica/No pertenece"
   },
   {
@@ -490,18 +490,18 @@
     "sector": "Vivienda, Ciudad y Territorio"
   },
   {
+    "nombre_entidad": "MUNICIPIO DE BUCARAMANGA",
+    "total_contratos": 1099,
+    "valor_total": 1668423805083.37,
+    "valor_promedio": 1518129031.0130756,
+    "sector": "Servicio Público"
+  },
+  {
     "nombre_entidad": "GOBERNACIÓN DE RISARALDA**",
     "total_contratos": 1052,
     "valor_total": 1667970632514.0,
     "valor_promedio": 1585523414.9372623,
     "sector": "No aplica/No pertenece"
-  },
-  {
-    "nombre_entidad": "MUNICIPIO DE BUCARAMANGA",
-    "total_contratos": 1099,
-    "valor_total": 1667874989768.02,
-    "valor_promedio": 1517629654.0200365,
-    "sector": "Servicio Público"
   },
   {
     "nombre_entidad": "ICBF REGIONAL CHOCO",
@@ -512,9 +512,9 @@
   },
   {
     "nombre_entidad": "REGIONAL DE ASEGURAMIENTO EN SALUD N° 8",
-    "total_contratos": 227,
-    "valor_total": 1625000039332.55,
-    "valor_promedio": 7158590481.64119,
+    "total_contratos": 230,
+    "valor_total": 1625658039332.55,
+    "valor_promedio": 7068078431.880652,
     "sector": "Servicio Público"
   },
   {
@@ -527,8 +527,8 @@
   {
     "nombre_entidad": "FABRICA DE LICORES Y ALCOHOLES DE ANTIOQUIA",
     "total_contratos": 523,
-    "valor_total": 1594378527241.8901,
-    "valor_promedio": 3048524908.6843023,
+    "valor_total": 1594378527241.89,
+    "valor_promedio": 3048524908.684302,
     "sector": "Industria"
   },
   {
@@ -548,8 +548,8 @@
   {
     "nombre_entidad": "GOBERNACION DEL HUILA*",
     "total_contratos": 1470,
-    "valor_total": 1567612795531.576,
-    "valor_promedio": 1066403262.2663782,
+    "valor_total": 1567672152731.576,
+    "valor_promedio": 1066443641.3139973,
     "sector": "Servicio Público"
   },
   {
@@ -567,18 +567,18 @@
     "sector": "defensa"
   },
   {
+    "nombre_entidad": "HOSPITAL MILITAR CENTRAL",
+    "total_contratos": 2504,
+    "valor_total": 1439376518087.42,
+    "valor_promedio": 574830877.8304392,
+    "sector": "defensa"
+  },
+  {
     "nombre_entidad": "ICBF REGIONAL NORTE DE SANTANDER",
     "total_contratos": 1722,
     "valor_total": 1437009744349.82,
     "valor_promedio": 834500432.2588967,
     "sector": "Salud y Protección Social"
-  },
-  {
-    "nombre_entidad": "HOSPITAL MILITAR CENTRAL",
-    "total_contratos": 2488,
-    "valor_total": 1436905205153.62,
-    "valor_promedio": 577534246.4443811,
-    "sector": "defensa"
   },
   {
     "nombre_entidad": "ICBF REGIONAL CUNDINAMARCA",
@@ -666,9 +666,9 @@
   },
   {
     "nombre_entidad": "Ministerio de las Culturas; las Artes y los Saberes",
-    "total_contratos": 787,
-    "valor_total": 1208952723841.8801,
-    "valor_promedio": 1536153397.5119188,
+    "total_contratos": 798,
+    "valor_total": 1210103834393.8801,
+    "valor_promedio": 1516420845.105113,
     "sector": "Cultura"
   },
   {
@@ -744,7 +744,7 @@
   {
     "nombre_entidad": "ALCALDIA MUNICIPIO DE SITIONUEVO",
     "total_contratos": 48,
-    "valor_total": 1014033312355.09,
+    "valor_total": 1014033312355.0901,
     "valor_promedio": 21125694007.39771,
     "sector": "Servicio Público"
   },
@@ -821,8 +821,8 @@
   {
     "nombre_entidad": "SUBRED INTEGRADA DE SERVICIOS DE SALUD SUR OCCIDENTE ESE.",
     "total_contratos": 1872,
-    "valor_total": 901118156201.88,
-    "valor_promedio": 481366536.4326282,
+    "valor_total": 901633213961.88,
+    "valor_promedio": 481641674.1249359,
     "sector": "Salud y Protección Social"
   },
   {
@@ -896,24 +896,24 @@
     "sector": "Relaciones Exteriores"
   },
   {
-    "nombre_entidad": "GOBERNACION DE CALDAS",
-    "total_contratos": 1047,
-    "valor_total": 781828122030.64,
-    "valor_promedio": 746731730.6882904,
-    "sector": "No aplica/No pertenece"
-  },
-  {
     "nombre_entidad": "INSTITUTO DEL DEPORTE; LA EDUCACIÓN FÍSICA Y LA RECREACIÒN DEL VALLE DEL CAUCA (INDERVALLE)",
-    "total_contratos": 154,
-    "valor_total": 767746385533.23,
-    "valor_promedio": 4985366139.826169,
+    "total_contratos": 156,
+    "valor_total": 772759395533.23,
+    "valor_promedio": 4953585868.802756,
     "sector": "deportes"
   },
   {
+    "nombre_entidad": "GOBERNACION DE CALDAS",
+    "total_contratos": 1029,
+    "valor_total": 763493017844.01,
+    "valor_promedio": 741975721.9086589,
+    "sector": "No aplica/No pertenece"
+  },
+  {
     "nombre_entidad": "MINSALUD",
-    "total_contratos": 106,
-    "valor_total": 760350467507.02,
-    "valor_promedio": 7173117617.990755,
+    "total_contratos": 99,
+    "valor_total": 758247610550.02,
+    "valor_promedio": 7659066773.232526,
     "sector": "Salud y Protección Social"
   },
   {
@@ -980,6 +980,13 @@
     "sector": "Servicio Público"
   },
   {
+    "nombre_entidad": "GOBERNACION DE CALDAS - Primero la Gente",
+    "total_contratos": 1386,
+    "valor_total": 677732676236.03,
+    "valor_promedio": 488984614.88891053,
+    "sector": "No aplica/No pertenece"
+  },
+  {
     "nombre_entidad": "GOBERNACIÓN DEL DEPARTAMENTO ARCHIPIELAGO DE SAN ANDRES PROVIDENCIA Y SANTA CATALINA",
     "total_contratos": 378,
     "valor_total": 661599229869.33,
@@ -987,11 +994,11 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "GOBERNACION DE CALDAS - Primero la Gente",
-    "total_contratos": 1368,
-    "valor_total": 659397572049.4,
-    "valor_promedio": 482015769.0419591,
-    "sector": "No aplica/No pertenece"
+    "nombre_entidad": "MUNICIPIO DE SAN JOSE DE CUCUTA.",
+    "total_contratos": 659,
+    "valor_total": 656756649692.14,
+    "valor_promedio": 996595826.5434598,
+    "sector": "Servicio Público"
   },
   {
     "nombre_entidad": "PROCURADURIA GENERAL DE LA NACION",
@@ -1029,13 +1036,6 @@
     "sector": "Cultura"
   },
   {
-    "nombre_entidad": "MUNICIPIO DE SAN JOSE DE CUCUTA.",
-    "total_contratos": 643,
-    "valor_total": 646173195337.47,
-    "valor_promedio": 1004934984.9727371,
-    "sector": "Servicio Público"
-  },
-  {
     "nombre_entidad": "ALCALDIA MUNICIPIO DE VILLAVICENCIO",
     "total_contratos": 806,
     "valor_total": 642106546981.62,
@@ -1059,8 +1059,8 @@
   {
     "nombre_entidad": "EMPRESA DE DESARROLLO URBANO DE BARRANQUILLA Y LA REGION CARIBE SA",
     "total_contratos": 64,
-    "valor_total": 625726336136.32,
-    "valor_promedio": 9776974002.13,
+    "valor_total": 625726336136.3201,
+    "valor_promedio": 9776974002.130001,
     "sector": "Vivienda, Ciudad y Territorio"
   },
   {
@@ -1170,9 +1170,9 @@
   },
   {
     "nombre_entidad": "ANI",
-    "total_contratos": 60,
-    "valor_total": 543375553292.32,
-    "valor_promedio": 9056259221.538668,
+    "total_contratos": 55,
+    "valor_total": 542041864987.32,
+    "valor_promedio": 9855306636.133091,
     "sector": "Transporte"
   },
   {
@@ -1450,9 +1450,9 @@
   },
   {
     "nombre_entidad": "ALCALDIA DE PASTO",
-    "total_contratos": 1034,
+    "total_contratos": 1036,
     "valor_total": 402422865568.6,
-    "valor_promedio": 389190392.23268855,
+    "valor_promedio": 388439059.4291506,
     "sector": "Servicio Público"
   },
   {
@@ -1465,8 +1465,8 @@
   {
     "nombre_entidad": "MUNICIPIO DE YOPAL..",
     "total_contratos": 404,
-    "valor_total": 398980544601.73,
-    "valor_promedio": 987575605.4498267,
+    "valor_total": 398980544601.73004,
+    "valor_promedio": 987575605.4498268,
     "sector": "Servicio Público"
   },
   {
@@ -1486,8 +1486,8 @@
   {
     "nombre_entidad": "CORPORACIÓN AUTÓNOMA REGIONAL DEL CANAL DEL DIQUE",
     "total_contratos": 222,
-    "valor_total": 389129466467.46,
-    "valor_promedio": 1752835434.538108,
+    "valor_total": 389129466467.45996,
+    "valor_promedio": 1752835434.5381079,
     "sector": "Ambiente y Desarrollo Sostenible"
   },
   {
@@ -1626,8 +1626,8 @@
   {
     "nombre_entidad": "CONGRESO DE LA REPÚBLICA - HONORABLE SENADO DE LA REPÚBLICA",
     "total_contratos": 176,
-    "valor_total": 339560426641.78,
-    "valor_promedio": 1929320605.9192047,
+    "valor_total": 339560426641.77997,
+    "valor_promedio": 1929320605.9192045,
     "sector": "No aplica/No pertenece"
   },
   {
@@ -1925,13 +1925,6 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "MUNICIPIO DE SAN JOSE DE CUCUTA",
-    "total_contratos": 241,
-    "valor_total": 250358046094.22,
-    "valor_promedio": 1038830066.7809958,
-    "sector": "Servicio Público"
-  },
-  {
     "nombre_entidad": "SOCIEDAD DE ACUEDUCTOS ALCANTARILLADOS Y ASEO AGUAS DEL HUILA SA ESP",
     "total_contratos": 169,
     "valor_total": 248961418869.0,
@@ -1979,6 +1972,13 @@
     "valor_total": 239905967245.21,
     "valor_promedio": 963477780.1012449,
     "sector": "Presidencia de la República"
+  },
+  {
+    "nombre_entidad": "MUNICIPIO DE SAN JOSE DE CUCUTA",
+    "total_contratos": 225,
+    "valor_total": 239774591739.55,
+    "valor_promedio": 1065664852.1757777,
+    "sector": "Servicio Público"
   },
   {
     "nombre_entidad": "IDACO",
@@ -2122,9 +2122,9 @@
   },
   {
     "nombre_entidad": "DEPARTAMENTO DE POLICIA SAN ANDRES; PROVIDENCIA Y SANTA CATALINA",
-    "total_contratos": 101,
-    "valor_total": 216658457701.77,
-    "valor_promedio": 2145133244.57198,
+    "total_contratos": 110,
+    "valor_total": 217180886007.77,
+    "valor_promedio": 1974371690.9797273,
     "sector": "defensa"
   },
   {
@@ -2212,6 +2212,13 @@
     "sector": "Salud y Protección Social"
   },
   {
+    "nombre_entidad": "EAG",
+    "total_contratos": 182,
+    "valor_total": 201354057982.38,
+    "valor_promedio": 1106340977.925165,
+    "sector": "No aplica/No pertenece"
+  },
+  {
     "nombre_entidad": "DIRECCIÓN DE SANIDAD EJÉRCITO1",
     "total_contratos": 270,
     "valor_total": 199297922562.04,
@@ -2249,8 +2256,8 @@
   {
     "nombre_entidad": "ALCALDIA DE BECERRIL CESAR",
     "total_contratos": 116,
-    "valor_total": 195419448881.25998,
-    "valor_promedio": 1684650421.3901722,
+    "valor_total": 195419448881.26,
+    "valor_promedio": 1684650421.3901725,
     "sector": "No aplica/No pertenece"
   },
   {
@@ -2275,13 +2282,6 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "EAG",
-    "total_contratos": 167,
-    "valor_total": 192090917479.94,
-    "valor_promedio": 1150245014.84994,
-    "sector": "No aplica/No pertenece"
-  },
-  {
     "nombre_entidad": "Unidad de Busqueda de Personas Desaparecidas",
     "total_contratos": 356,
     "valor_total": 191713575058.55,
@@ -2303,18 +2303,18 @@
     "sector": "No aplica/No pertenece"
   },
   {
+    "nombre_entidad": "CENAC PUENTE ARANDA+",
+    "total_contratos": 327,
+    "valor_total": 188495882094.3,
+    "valor_promedio": 576440006.4045871,
+    "sector": "defensa"
+  },
+  {
     "nombre_entidad": "ALCALDIA MUNICIPAL DE TURBACO BOLIVAR",
     "total_contratos": 272,
     "valor_total": 188156538527.46,
     "valor_promedio": 691751979.8803676,
     "sector": "Servicio Público"
-  },
-  {
-    "nombre_entidad": "CENAC PUENTE ARANDA+",
-    "total_contratos": 322,
-    "valor_total": 187493248184.54,
-    "valor_promedio": 582277168.274969,
-    "sector": "defensa"
   },
   {
     "nombre_entidad": "HOSPITAL CENTRAL DE LA POLICIA",
@@ -2395,9 +2395,9 @@
   },
   {
     "nombre_entidad": "Ministerio de las Culturas, las Artes y los Saberes",
-    "total_contratos": 158,
-    "valor_total": 178293762461.13,
-    "valor_promedio": 1128441534.5641139,
+    "total_contratos": 147,
+    "valor_total": 177142651909.13,
+    "valor_promedio": 1205052053.8036056,
     "sector": "Cultura"
   },
   {
@@ -2406,6 +2406,13 @@
     "valor_total": 175114752005.47,
     "valor_promedio": 994970181.8492614,
     "sector": "Salud y Protección Social"
+  },
+  {
+    "nombre_entidad": "C.R.A",
+    "total_contratos": 108,
+    "valor_total": 173348093362.88998,
+    "valor_promedio": 1605074938.5452776,
+    "sector": "agricultura"
   },
   {
     "nombre_entidad": "SENA REGIONAL ANTIOQUIA Grupo de Apoyo Administrativo Mixto",
@@ -2471,13 +2478,6 @@
     "sector": "Ambiente y Desarrollo Sostenible"
   },
   {
-    "nombre_entidad": "C.R.A",
-    "total_contratos": 106,
-    "valor_total": 169204496962.88998,
-    "valor_promedio": 1596268839.272547,
-    "sector": "agricultura"
-  },
-  {
     "nombre_entidad": "FISCALÍA GENERAL DE LA NACIÓN REGIONAL CENTRAL",
     "total_contratos": 315,
     "valor_total": 168717197654.9,
@@ -2507,9 +2507,9 @@
   },
   {
     "nombre_entidad": "AGENCIA NACIONAL DE SEGURIDAD VIAL",
-    "total_contratos": 255,
+    "total_contratos": 259,
     "valor_total": 167012865852.47,
-    "valor_promedio": 654952415.1077255,
+    "valor_promedio": 644837319.8937066,
     "sector": "Transporte"
   },
   {
@@ -2716,6 +2716,13 @@
     "sector": "Salud y Protección Social"
   },
   {
+    "nombre_entidad": "INSTITUTO DE HIDROLOGIA; METEOROLOGÍA Y ESTUDIOS AMBIENTALES",
+    "total_contratos": 346,
+    "valor_total": 146211140224.85,
+    "valor_promedio": 422575549.7828035,
+    "sector": "Ambiente y Desarrollo Sostenible"
+  },
+  {
     "nombre_entidad": "ISVIMED",
     "total_contratos": 107,
     "valor_total": 144944804001.99,
@@ -2730,6 +2737,13 @@
     "sector": "Vivienda, Ciudad y Territorio"
   },
   {
+    "nombre_entidad": "IU PASCUAL BRAVO COMPRADOR",
+    "total_contratos": 332,
+    "valor_total": 144372332137.71,
+    "valor_promedio": 434856422.1015361,
+    "sector": "Educación Nacional"
+  },
+  {
     "nombre_entidad": "SUPERINTENDENCIA FINANCIERA DE COLOMBIA**",
     "total_contratos": 431,
     "valor_total": 144045690155.48,
@@ -2742,13 +2756,6 @@
     "valor_total": 143858423634.52,
     "valor_promedio": 999016830.7952777,
     "sector": "Transporte"
-  },
-  {
-    "nombre_entidad": "IU PASCUAL BRAVO COMPRADOR",
-    "total_contratos": 324,
-    "valor_total": 143738595706.71,
-    "valor_promedio": 443637641.07009256,
-    "sector": "Educación Nacional"
   },
   {
     "nombre_entidad": "TELEVISION REGIONAL DEL ORIENTE LIMITADA. CANAL TRO",
@@ -2774,8 +2781,8 @@
   {
     "nombre_entidad": "Secretaría de Hábitat e Infraestructura - Alcaldía de Tuluá",
     "total_contratos": 69,
-    "valor_total": 142372347860.61,
-    "valor_promedio": 2063367360.2986953,
+    "valor_total": 142372347860.61002,
+    "valor_promedio": 2063367360.2986958,
     "sector": "Servicio Público"
   },
   {
@@ -2794,17 +2801,10 @@
   },
   {
     "nombre_entidad": "CORPOCALDAS.",
-    "total_contratos": 451,
+    "total_contratos": 452,
     "valor_total": 140874131754.91,
-    "valor_promedio": 312359493.91332597,
+    "valor_promedio": 311668433.08608407,
     "sector": "No aplica/No pertenece"
-  },
-  {
-    "nombre_entidad": "INSTITUTO DE HIDROLOGIA; METEOROLOGÍA Y ESTUDIOS AMBIENTALES",
-    "total_contratos": 331,
-    "valor_total": 140679584299.85,
-    "valor_promedio": 425013849.84848946,
-    "sector": "Ambiente y Desarrollo Sostenible"
   },
   {
     "nombre_entidad": "ALCALDIA LOCAL DE SUMAPAZ",
@@ -2837,8 +2837,8 @@
   {
     "nombre_entidad": "MUNICIPIO DE BARBOSA",
     "total_contratos": 443,
-    "valor_total": 134206881577.26001,
-    "valor_promedio": 302950071.28049666,
+    "valor_total": 134206881577.26,
+    "valor_promedio": 302950071.2804966,
     "sector": "Servicio Público"
   },
   {
@@ -2882,13 +2882,6 @@
     "valor_total": 131882820092.12,
     "valor_promedio": 400859635.5383586,
     "sector": "Salud y Protección Social"
-  },
-  {
-    "nombre_entidad": "EMPRESA AUTONOMA GUATAPE",
-    "total_contratos": 91,
-    "valor_total": 131093833460.06,
-    "valor_promedio": 1440591576.4841757,
-    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "ICBF REGIONAL GUAVIARE",
@@ -2982,6 +2975,13 @@
     "sector": "Salud y Protección Social"
   },
   {
+    "nombre_entidad": "EMPRESA AUTONOMA GUATAPE",
+    "total_contratos": 76,
+    "valor_total": 121830692957.62,
+    "valor_promedio": 1603035433.6528947,
+    "sector": "No aplica/No pertenece"
+  },
+  {
     "nombre_entidad": "AUTORIDAD NACIONAL DE LICENCIAS AMBIENTALES - ANLA",
     "total_contratos": 128,
     "valor_total": 121093727483.68001,
@@ -3024,6 +3024,13 @@
     "sector": "Servicio Público"
   },
   {
+    "nombre_entidad": "Universidad del Atlántico",
+    "total_contratos": 423,
+    "valor_total": 119240700812.05,
+    "valor_promedio": 281892909.7211584,
+    "sector": "Educación Nacional"
+  },
+  {
     "nombre_entidad": "ALCALDÍA MUNICIPAL SAN JUAN DE RIOSECO",
     "total_contratos": 16,
     "valor_total": 118626241829.0,
@@ -3052,13 +3059,6 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "SECRETARIA DISTRITAL DE SEGURIDAD, CONVIVENCIA Y JUSTICIA",
-    "total_contratos": 46,
-    "valor_total": 117263464662.0,
-    "valor_promedio": 2549205753.521739,
-    "sector": "No aplica/No pertenece"
-  },
-  {
     "nombre_entidad": "INSTITUCION UNIVERSITARIA DE ENVIGADO",
     "total_contratos": 175,
     "valor_total": 116976282695.58,
@@ -3082,8 +3082,8 @@
   {
     "nombre_entidad": "INDERHUILA",
     "total_contratos": 119,
-    "valor_total": 115567665248.68,
-    "valor_promedio": 971156850.8292437,
+    "valor_total": 115567665248.68001,
+    "valor_promedio": 971156850.8292438,
     "sector": "deportes"
   },
   {
@@ -3120,6 +3120,13 @@
     "valor_total": 114505751419.0,
     "valor_promedio": 734011227.0448718,
     "sector": "Cultura"
+  },
+  {
+    "nombre_entidad": "SECRETARIA DISTRITAL DE SEGURIDAD, CONVIVENCIA Y JUSTICIA",
+    "total_contratos": 40,
+    "valor_total": 114418197870.0,
+    "valor_promedio": 2860454946.75,
+    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "REGIONAL DE ASEGURAMIENTO EN SALUD N°6",
@@ -3235,16 +3242,9 @@
   },
   {
     "nombre_entidad": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
-    "total_contratos": 36,
-    "valor_total": 108639192244.0,
-    "valor_promedio": 3017755340.111111,
-    "sector": "Educación Nacional"
-  },
-  {
-    "nombre_entidad": "Universidad del Atlántico",
-    "total_contratos": 405,
-    "valor_total": 108453106797.53,
-    "valor_promedio": 267785448.88279012,
+    "total_contratos": 33,
+    "valor_total": 107908659944.0,
+    "valor_promedio": 3269959392.242424,
     "sector": "Educación Nacional"
   },
   {
@@ -3402,18 +3402,18 @@
     "sector": "No aplica/No pertenece"
   },
   {
+    "nombre_entidad": "INSTITUTO DE FINANCIAMIENTO; PROMOCION Y DESARROLLO DE CALDAS",
+    "total_contratos": 166,
+    "valor_total": 97968465706.09,
+    "valor_promedio": 590171480.1571686,
+    "sector": "No aplica/No pertenece"
+  },
+  {
     "nombre_entidad": "SECRETARIA DISTRITAL DE PLANEACION",
     "total_contratos": 242,
     "valor_total": 97903832050.81,
     "valor_promedio": 404561289.466157,
     "sector": "Planeación"
-  },
-  {
-    "nombre_entidad": "INSTITUTO DE FINANCIAMIENTO; PROMOCION Y DESARROLLO DE CALDAS",
-    "total_contratos": 163,
-    "valor_total": 97836889982.09,
-    "valor_promedio": 600226318.9085276,
-    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "CORPORACION AUTONOMA REGIONAL DEL ALTO MAGDALENA",
@@ -3474,8 +3474,8 @@
   {
     "nombre_entidad": "CORPORACION AUTONOMA REGIONAL DE LA GUAJIRA",
     "total_contratos": 143,
-    "valor_total": 95976986041.68001,
-    "valor_promedio": 671167734.5572028,
+    "valor_total": 95976986041.68,
+    "valor_promedio": 671167734.5572027,
     "sector": "Ambiente y Desarrollo Sostenible"
   },
   {
@@ -3516,8 +3516,8 @@
   {
     "nombre_entidad": "CENTRAL ADMINISTRATIVA Y CONTABLE ESPECIALIZADA CENAC EDUCACIÓN//",
     "total_contratos": 282,
-    "valor_total": 92846253014.20999,
-    "valor_promedio": 329242031.96528363,
+    "valor_total": 92846253014.21,
+    "valor_promedio": 329242031.9652837,
     "sector": "defensa"
   },
   {
@@ -3654,18 +3654,18 @@
     "sector": "defensa"
   },
   {
+    "nombre_entidad": "DIRECCION DE SANIDAD EJERCITO DISPENSARIO MÉDICO SUROCCIDENTE",
+    "total_contratos": 298,
+    "valor_total": 86762830754.92,
+    "valor_promedio": 291150438.7748993,
+    "sector": "defensa"
+  },
+  {
     "nombre_entidad": "SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE GOBIERNO",
     "total_contratos": 77,
     "valor_total": 86697338221.0,
     "valor_promedio": 1125939457.4155843,
     "sector": "No aplica/No pertenece"
-  },
-  {
-    "nombre_entidad": "DIRECCION DE SANIDAD EJERCITO DISPENSARIO MÉDICO SUROCCIDENTE",
-    "total_contratos": 295,
-    "valor_total": 86272830761.38,
-    "valor_promedio": 292450273.76738983,
-    "sector": "defensa"
   },
   {
     "nombre_entidad": "CENAC TOLEMAIDA",
@@ -3894,8 +3894,8 @@
   {
     "nombre_entidad": "MUNICIPIO DE TAURAMENA",
     "total_contratos": 269,
-    "valor_total": 75178280155.43001,
-    "valor_promedio": 279473160.42910784,
+    "valor_total": 75178280155.43,
+    "valor_promedio": 279473160.4291078,
     "sector": "Servicio Público"
   },
   {
@@ -4025,7 +4025,7 @@
     "sector": "defensa"
   },
   {
-    "nombre_entidad": "Empresa oficial de Acueducto, Alcantarillado y Aseo de Sincelejo EMPAS E.S.P",
+    "nombre_entidad": "Empresa oficial de Acueducto; Alcantarillado y Aseo de Sincelejo EMPAS E.S.P",
     "total_contratos": 1,
     "valor_total": 71101912976.34,
     "valor_promedio": 71101912976.34,
@@ -4118,14 +4118,14 @@
   {
     "nombre_entidad": "MUNICIPIO DE EL CERRITO.",
     "total_contratos": 208,
-    "valor_total": 68251047664.909996,
+    "valor_total": 68251047664.91,
     "valor_promedio": 328130036.85052884,
     "sector": "Servicio Público"
   },
   {
     "nombre_entidad": "MUNICIPIO DE LA CALERA CUNDINAMARCA",
     "total_contratos": 381,
-    "valor_total": 67569932199.840004,
+    "valor_total": 67569932199.84,
     "valor_promedio": 177348903.41165355,
     "sector": "No aplica/No pertenece"
   },
@@ -4222,9 +4222,9 @@
   },
   {
     "nombre_entidad": "ANSV",
-    "total_contratos": 99,
+    "total_contratos": 95,
     "valor_total": 64084757823.6,
-    "valor_promedio": 647320786.0969697,
+    "valor_promedio": 674576398.1431578,
     "sector": "Transporte"
   },
   {
@@ -4347,18 +4347,18 @@
     "sector": "No aplica/No pertenece"
   },
   {
+    "nombre_entidad": "Institución Universitaria de Roldanillo",
+    "total_contratos": 147,
+    "valor_total": 62011879464.97,
+    "valor_promedio": 421849520.16986394,
+    "sector": "Educación Nacional"
+  },
+  {
     "nombre_entidad": "ARC-BACAIM6",
     "total_contratos": 317,
     "valor_total": 61861772996.26,
     "valor_promedio": 195147548.88410094,
     "sector": "defensa"
-  },
-  {
-    "nombre_entidad": "Institución Universitaria de Roldanillo",
-    "total_contratos": 144,
-    "valor_total": 61817320839.97,
-    "valor_promedio": 429286950.2775695,
-    "sector": "Educación Nacional"
   },
   {
     "nombre_entidad": "GOBERNACION DEL VALLE DEL CAUCA - DADI",
@@ -4412,8 +4412,8 @@
   {
     "nombre_entidad": "ALCALDIA LOCAL DE ANTONIO NARIÑO",
     "total_contratos": 160,
-    "valor_total": 60038645217.979996,
-    "valor_promedio": 375241532.61237496,
+    "valor_total": 60038645217.98,
+    "valor_promedio": 375241532.612375,
     "sector": "Servicio Público"
   },
   {
@@ -4529,6 +4529,13 @@
     "sector": "Industria"
   },
   {
+    "nombre_entidad": "SENA TOLIMA 1",
+    "total_contratos": 542,
+    "valor_total": 56669716654.15,
+    "valor_promedio": 104556672.79363468,
+    "sector": "Trabajo"
+  },
+  {
     "nombre_entidad": "ARCHIVO GENERAL DE LA NACION",
     "total_contratos": 193,
     "valor_total": 56619006479.56,
@@ -4548,13 +4555,6 @@
     "valor_total": 56246554903.48,
     "valor_promedio": 128124270.85075171,
     "sector": "No aplica/No pertenece"
-  },
-  {
-    "nombre_entidad": "SENA TOLIMA 1",
-    "total_contratos": 532,
-    "valor_total": 56021333631.15,
-    "valor_promedio": 105303258.70516917,
-    "sector": "Trabajo"
   },
   {
     "nombre_entidad": "BIBLIOTECA PUBLICA PILOTO DE MEDELLIN PARA AMERICA LATINA",
@@ -4720,8 +4720,8 @@
   {
     "nombre_entidad": "MUNICIPIO DE BRICEÑO",
     "total_contratos": 73,
-    "valor_total": 51909313459.63,
-    "valor_promedio": 711086485.7483561,
+    "valor_total": 51909313459.630005,
+    "valor_promedio": 711086485.7483562,
     "sector": "Servicio Público"
   },
   {
@@ -4788,11 +4788,11 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "CORPORACIÓN AUTÓNOMA REGIONAL DEL ATLÁNTICO",
-    "total_contratos": 29,
-    "valor_total": 50683175228.39,
-    "valor_promedio": 1747695697.5306897,
-    "sector": "agricultura"
+    "nombre_entidad": "SENA REGIONAL DISTRITO CAPITAL Grupo Administrativo Intercentros CEET **",
+    "total_contratos": 295,
+    "valor_total": 50636261194.04,
+    "valor_promedio": 171648343.03064406,
+    "sector": "Trabajo"
   },
   {
     "nombre_entidad": "MUNICIPIO DE SAN JERONIMO",
@@ -4863,13 +4863,6 @@
     "valor_total": 49559733675.65,
     "valor_promedio": 317690600.4849359,
     "sector": "Educación Nacional"
-  },
-  {
-    "nombre_entidad": "SENA REGIONAL DISTRITO CAPITAL Grupo Administrativo Intercentros CEET **",
-    "total_contratos": 281,
-    "valor_total": 49229868474.27,
-    "valor_promedio": 175195261.47427046,
-    "sector": "Trabajo"
   },
   {
     "nombre_entidad": "MUNICIPIO DE VILLA DE LEYVA//",
@@ -4961,6 +4954,13 @@
     "valor_total": 46542289884.53,
     "valor_promedio": 179008807.2481923,
     "sector": "No aplica/No pertenece"
+  },
+  {
+    "nombre_entidad": "CORPORACIÓN AUTÓNOMA REGIONAL DEL ATLÁNTICO",
+    "total_contratos": 27,
+    "valor_total": 46539578828.39,
+    "valor_promedio": 1723688104.7551851,
+    "sector": "agricultura"
   },
   {
     "nombre_entidad": "SERVICIO NACIONAL DE APRENDIZAJE SENA REGIONAL CORDOBA",
@@ -5336,8 +5336,8 @@
   {
     "nombre_entidad": "SENA REGIONAL BOYACA Grupo Administrativo CGAFE",
     "total_contratos": 103,
-    "valor_total": 40869210859.810005,
-    "valor_promedio": 396788454.9496117,
+    "valor_total": 40869210859.81,
+    "valor_promedio": 396788454.9496116,
     "sector": "Trabajo"
   },
   {
@@ -5425,6 +5425,13 @@
     "sector": "Trabajo"
   },
   {
+    "nombre_entidad": "ESCUELA DE CADETES DE POLICIA GENERAL FRANCISCO DE PAULA SANTANDER",
+    "total_contratos": 238,
+    "valor_total": 39684160997.59,
+    "valor_promedio": 166740172.2587815,
+    "sector": "defensa"
+  },
+  {
     "nombre_entidad": "FONDO ESPECIAL DE VIVIENDA DEL MUNICIPIO DE SANTIAGO DE CALI",
     "total_contratos": 18,
     "valor_total": 39599909327.14,
@@ -5451,13 +5458,6 @@
     "valor_total": 39291350787.22,
     "valor_promedio": 141846031.7228159,
     "sector": "Servicio Público"
-  },
-  {
-    "nombre_entidad": "ESCUELA DE CADETES DE POLICIA GENERAL FRANCISCO DE PAULA SANTANDER",
-    "total_contratos": 234,
-    "valor_total": 39164074616.59,
-    "valor_promedio": 167367840.2418376,
-    "sector": "defensa"
   },
   {
     "nombre_entidad": "ALCALDIA DE MALAMBO",
@@ -5558,13 +5558,6 @@
     "sector": "Ambiente y Desarrollo Sostenible"
   },
   {
-    "nombre_entidad": "Institución Universitaria Pascual Bravo COMPRADOR",
-    "total_contratos": 133,
-    "valor_total": 37733861692.33,
-    "valor_promedio": 283713245.8069925,
-    "sector": "Educación Nacional"
-  },
-  {
     "nombre_entidad": "SENA REGIONAL NARIÑO Grupo de Apoyo Administrativo Mixto",
     "total_contratos": 437,
     "valor_total": 37599447743.44,
@@ -5600,6 +5593,13 @@
     "sector": "Ambiente y Desarrollo Sostenible"
   },
   {
+    "nombre_entidad": "Institución Universitaria Pascual Bravo COMPRADOR",
+    "total_contratos": 125,
+    "valor_total": 37100125261.33,
+    "valor_promedio": 296801002.09064,
+    "sector": "Educación Nacional"
+  },
+  {
     "nombre_entidad": "MUNICIPIO DE YONDO",
     "total_contratos": 101,
     "valor_total": 36818175668.95,
@@ -5609,8 +5609,8 @@
   {
     "nombre_entidad": "empresa social del estado región de salud soacha.",
     "total_contratos": 116,
-    "valor_total": 36718549560.52,
-    "valor_promedio": 316539220.34931034,
+    "valor_total": 36718549560.520004,
+    "valor_promedio": 316539220.3493104,
     "sector": "Salud y Protección Social"
   },
   {
@@ -5630,8 +5630,8 @@
   {
     "nombre_entidad": "ESCUELA DE SUBOFICIALES Y NIVEL EJECUTIVO  GONZALO JIMENEZ DE QUESADA",
     "total_contratos": 147,
-    "valor_total": 36619454297.91,
-    "valor_promedio": 249111933.99938777,
+    "valor_total": 36619454297.909996,
+    "valor_promedio": 249111933.99938774,
     "sector": "defensa"
   },
   {
@@ -5640,6 +5640,13 @@
     "valor_total": 36536293198.7,
     "valor_promedio": 25639503.999087717,
     "sector": "Planeación"
+  },
+  {
+    "nombre_entidad": "INSTITUCIÓN UNIVERSITARIA DIGITAL DE ANTIOQUIA",
+    "total_contratos": 82,
+    "valor_total": 36285481697.91,
+    "valor_promedio": 442505874.36475617,
+    "sector": "Educación Nacional"
   },
   {
     "nombre_entidad": "UNIDAD DE PLANEACIÓN DE INFRAESTRUCTURA DE TRANSPORTE",
@@ -5656,25 +5663,11 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "INSTITUCIÓN UNIVERSITARIA DIGITAL DE ANTIOQUIA",
-    "total_contratos": 77,
-    "valor_total": 36021657697.91,
-    "valor_promedio": 467813736.33649355,
-    "sector": "Educación Nacional"
-  },
-  {
     "nombre_entidad": "Alcaldía Municipal De Hatonuevo",
     "total_contratos": 96,
     "valor_total": 36008858755.84,
     "valor_promedio": 375092278.70666665,
     "sector": "No aplica/No pertenece"
-  },
-  {
-    "nombre_entidad": "CENTRAL ADMINISTRATIVA Y CONTABLE  PUENTE ARANDA+",
-    "total_contratos": 78,
-    "valor_total": 35848527504.19,
-    "valor_promedio": 459596506.4639744,
-    "sector": "defensa"
   },
   {
     "nombre_entidad": "Rama Judicial – Dirección Seccional de Administración Judicial de Tunja",
@@ -5747,6 +5740,13 @@
     "sector": "Salud y Protección Social"
   },
   {
+    "nombre_entidad": "CENTRAL ADMINISTRATIVA Y CONTABLE  PUENTE ARANDA+",
+    "total_contratos": 73,
+    "valor_total": 34845893594.43,
+    "valor_promedio": 477341008.14287674,
+    "sector": "defensa"
+  },
+  {
     "nombre_entidad": "POLICÍA METROPOLITANA DE MANIZALES",
     "total_contratos": 320,
     "valor_total": 34825499459.16,
@@ -5777,8 +5777,8 @@
   {
     "nombre_entidad": "LOTERIA DE BOYCA",
     "total_contratos": 73,
-    "valor_total": 34671698138.52,
-    "valor_promedio": 474954769.02082187,
+    "valor_total": 34671698138.520004,
+    "valor_promedio": 474954769.020822,
     "sector": "Industria"
   },
   {
@@ -5845,13 +5845,6 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "INSTITUTO DEL DEPORTE, LA EDUCACIÓN FÍSICA Y LA RECREACIÒN DEL VALLE DEL CAUCA (INDERVALLE)",
-    "total_contratos": 29,
-    "valor_total": 34036987676.0,
-    "valor_promedio": 1173689230.2068965,
-    "sector": "deportes"
-  },
-  {
     "nombre_entidad": "EDUH-Turbo",
     "total_contratos": 8,
     "valor_total": 33995896753.33,
@@ -5903,8 +5896,8 @@
   {
     "nombre_entidad": "ALCALDIA DE SIMITI BOLIVAR",
     "total_contratos": 49,
-    "valor_total": 32977209419.8,
-    "valor_promedio": 673004273.8734694,
+    "valor_total": 32977209419.800003,
+    "valor_promedio": 673004273.8734695,
     "sector": "No aplica/No pertenece"
   },
   {
@@ -6011,13 +6004,6 @@
     "valor_total": 32128160934.34,
     "valor_promedio": 2677346744.528333,
     "sector": "Planeación"
-  },
-  {
-    "nombre_entidad": "UNIATLANTICO",
-    "total_contratos": 162,
-    "valor_total": 32029190107.93,
-    "valor_promedio": 197711050.0489506,
-    "sector": "Educación Nacional"
   },
   {
     "nombre_entidad": "ALCALDIA DE HONDA",
@@ -6246,8 +6232,8 @@
   {
     "nombre_entidad": "CENACCALI",
     "total_contratos": 309,
-    "valor_total": 30087547934.420002,
-    "valor_promedio": 97370705.28938513,
+    "valor_total": 30087547934.42,
+    "valor_promedio": 97370705.28938511,
     "sector": "defensa"
   },
   {
@@ -6298,6 +6284,13 @@
     "valor_total": 29222620492.83,
     "valor_promedio": 268097435.7140367,
     "sector": "agricultura"
+  },
+  {
+    "nombre_entidad": "INSTITUTO DEL DEPORTE, LA EDUCACIÓN FÍSICA Y LA RECREACIÒN DEL VALLE DEL CAUCA (INDERVALLE)",
+    "total_contratos": 27,
+    "valor_total": 29023977676.0,
+    "valor_promedio": 1074962136.148148,
+    "sector": "deportes"
   },
   {
     "nombre_entidad": "FONDO ROTATORIO MUNICIPAL DE VALORIZACION DE SINCELEJO",
@@ -6419,6 +6412,13 @@
     "sector": "Información Estadística"
   },
   {
+    "nombre_entidad": "INSTITUTO  DISTRITAL DE CIENCIA; BIOTECNOLOGIA E INNOVACIÓN EN SALUD - IDCBIS",
+    "total_contratos": 431,
+    "valor_total": 27486624940.16,
+    "valor_promedio": 63774071.786914155,
+    "sector": "Ciencia Tecnología"
+  },
+  {
     "nombre_entidad": "ESE SANTA BARBARA DE ISCUANDE",
     "total_contratos": 5,
     "valor_total": 27479166800.0,
@@ -6456,8 +6456,8 @@
   {
     "nombre_entidad": "ALCALDIA MUNICIPAL DE SANTA BARBARA",
     "total_contratos": 195,
-    "valor_total": 27180264037.710003,
-    "valor_promedio": 139385969.42415386,
+    "valor_total": 27180264037.71,
+    "valor_promedio": 139385969.42415383,
     "sector": "Servicio Público"
   },
   {
@@ -6484,8 +6484,8 @@
   {
     "nombre_entidad": "MUNICIPIO DE SEVILLA",
     "total_contratos": 157,
-    "valor_total": 27064168723.170002,
-    "valor_promedio": 172383240.27496818,
+    "valor_total": 27064168723.17,
+    "valor_promedio": 172383240.27496815,
     "sector": "No aplica/No pertenece"
   },
   {
@@ -6580,6 +6580,13 @@
     "sector": "Servicio Público"
   },
   {
+    "nombre_entidad": "Secretaría de Gobierno; Convivencia y Seguridad - Alcaldía de Tuluá",
+    "total_contratos": 85,
+    "valor_total": 26012930661.53,
+    "valor_promedio": 306034478.37094116,
+    "sector": "Servicio Público"
+  },
+  {
     "nombre_entidad": "Alcaldía Municipal de San Martín; Cesar",
     "total_contratos": 84,
     "valor_total": 25906489506.41,
@@ -6613,13 +6620,6 @@
     "valor_total": 25666318163.64,
     "valor_promedio": 104760482.30057143,
     "sector": "Salud y Protección Social"
-  },
-  {
-    "nombre_entidad": "Secretaría de Gobierno; Convivencia y Seguridad - Alcaldía de Tuluá",
-    "total_contratos": 81,
-    "valor_total": 25568994737.53,
-    "valor_promedio": 315666601.69790125,
-    "sector": "Servicio Público"
   },
   {
     "nombre_entidad": "CONTADURÍA GENERAL DE LA NACIÓN",
@@ -6734,13 +6734,6 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "INSTITUTO  DISTRITAL DE CIENCIA; BIOTECNOLOGIA E INNOVACIÓN EN SALUD - IDCBIS",
-    "total_contratos": 414,
-    "valor_total": 24981324779.6,
-    "valor_promedio": 60341364.20193236,
-    "sector": "Ciencia Tecnología"
-  },
-  {
     "nombre_entidad": "ÁREA METROPOLITANA DE BARRANQUILLA",
     "total_contratos": 83,
     "valor_total": 24730196063.57,
@@ -6759,13 +6752,6 @@
     "total_contratos": 150,
     "valor_total": 24678949567.47,
     "valor_promedio": 164526330.4498,
-    "sector": "defensa"
-  },
-  {
-    "nombre_entidad": "DISAN-DMSOC",
-    "total_contratos": 50,
-    "valor_total": 24544101787.24,
-    "valor_promedio": 490882035.74480003,
     "sector": "defensa"
   },
   {
@@ -6827,8 +6813,8 @@
   {
     "nombre_entidad": "SENA REGIONAL CALDAS Grupo de Apoyo Administrativo Mixto",
     "total_contratos": 137,
-    "valor_total": 24261256805.88,
-    "valor_promedio": 177089465.7363504,
+    "valor_total": 24261256805.879997,
+    "valor_promedio": 177089465.73635036,
     "sector": "Trabajo"
   },
   {
@@ -6844,6 +6830,13 @@
     "valor_total": 24116773892.0,
     "valor_promedio": 24116773892.0,
     "sector": "Servicio Público"
+  },
+  {
+    "nombre_entidad": "DISAN-DMSOC",
+    "total_contratos": 47,
+    "valor_total": 24054101793.7,
+    "valor_promedio": 511789399.86595744,
+    "sector": "defensa"
   },
   {
     "nombre_entidad": "COJAM",
@@ -6883,8 +6876,8 @@
   {
     "nombre_entidad": "SENA REGIONAL ANTIOQUIA Grupo Administrativo Complejo Itagüí",
     "total_contratos": 248,
-    "valor_total": 23708133047.1,
-    "valor_promedio": 95597310.67379032,
+    "valor_total": 23708133047.100002,
+    "valor_promedio": 95597310.67379034,
     "sector": "Trabajo"
   },
   {
@@ -6895,18 +6888,18 @@
     "sector": "Transporte"
   },
   {
+    "nombre_entidad": "MENEV",
+    "total_contratos": 158,
+    "valor_total": 23641422169.18,
+    "valor_promedio": 149629254.23531646,
+    "sector": "defensa"
+  },
+  {
     "nombre_entidad": "MUNICIPIO DE MACANAL",
     "total_contratos": 109,
     "valor_total": 23632266967.27,
     "valor_promedio": 216809788.69055048,
     "sector": "Servicio Público"
-  },
-  {
-    "nombre_entidad": "MENEV",
-    "total_contratos": 156,
-    "valor_total": 23623422169.18,
-    "valor_promedio": 151432193.3921795,
-    "sector": "defensa"
   },
   {
     "nombre_entidad": "ARTESANIAS DE COLOMBIA S.A",
@@ -7000,13 +6993,6 @@
     "sector": "Trabajo"
   },
   {
-    "nombre_entidad": "INSTITUTO DE HIDROLOGIA, METEOROLOGÍA Y ESTUDIOS AMBIENTALES",
-    "total_contratos": 53,
-    "valor_total": 22954099099.43,
-    "valor_promedio": 433096209.4232076,
-    "sector": "Ambiente y Desarrollo Sostenible"
-  },
-  {
     "nombre_entidad": "CATEDRAL DE SAL DE ZIPAQUIRÁ SASEM",
     "total_contratos": 150,
     "valor_total": 22950319103.48,
@@ -7037,8 +7023,8 @@
   {
     "nombre_entidad": "AGUAS DEL NORTE ANTIOQUEÑO S.A. E.S.P.",
     "total_contratos": 57,
-    "valor_total": 22772617178.420002,
-    "valor_promedio": 399519599.6214035,
+    "valor_total": 22772617178.42,
+    "valor_promedio": 399519599.62140346,
     "sector": "Ambiente y Desarrollo Sostenible"
   },
   {
@@ -7057,9 +7043,9 @@
   },
   {
     "nombre_entidad": "UAESPE",
-    "total_contratos": 89,
-    "valor_total": 22290506075.35,
-    "valor_promedio": 250455124.44213483,
+    "total_contratos": 92,
+    "valor_total": 22467118161.35,
+    "valor_promedio": 244207806.10163042,
     "sector": "Trabajo"
   },
   {
@@ -7079,8 +7065,8 @@
   {
     "nombre_entidad": "SENA REGIONAL CAQUETA",
     "total_contratos": 215,
-    "valor_total": 22176455112.17,
-    "valor_promedio": 103146302.84730232,
+    "valor_total": 22176455112.170002,
+    "valor_promedio": 103146302.84730233,
     "sector": "Trabajo"
   },
   {
@@ -7147,6 +7133,13 @@
     "sector": "Educación Nacional"
   },
   {
+    "nombre_entidad": "SUPERINTENDENCIA DE VIGILANCIA Y SEGURIDAD PRIVADA - MD",
+    "total_contratos": 123,
+    "valor_total": 21775959669.09,
+    "valor_promedio": 177040322.51292682,
+    "sector": "defensa"
+  },
+  {
     "nombre_entidad": "SECRETARIA JURIDICA DISTRITAL.",
     "total_contratos": 108,
     "valor_total": 21733694357.47,
@@ -7159,13 +7152,6 @@
     "valor_total": 21725246303.02,
     "valor_promedio": 255591132.97670588,
     "sector": "Salud y Protección Social"
-  },
-  {
-    "nombre_entidad": "HOSMIL",
-    "total_contratos": 56,
-    "valor_total": 21672402922.36,
-    "valor_promedio": 387007195.04214287,
-    "sector": "defensa"
   },
   {
     "nombre_entidad": "Empresa de Desarrollo Urbano Rural Integral",
@@ -7215,6 +7201,13 @@
     "valor_total": 21258513557.26,
     "valor_promedio": 59051426.54794444,
     "sector": "Ley de Justicia"
+  },
+  {
+    "nombre_entidad": "UNIATLANTICO",
+    "total_contratos": 144,
+    "valor_total": 21241596093.41,
+    "valor_promedio": 147511083.98201388,
+    "sector": "Educación Nacional"
   },
   {
     "nombre_entidad": "DEPARTAMENTO DE POLICIA CHOCO",
@@ -7525,6 +7518,13 @@
     "sector": "Trabajo"
   },
   {
+    "nombre_entidad": "HOSMIL",
+    "total_contratos": 40,
+    "valor_total": 19201089988.56,
+    "valor_promedio": 480027249.71400005,
+    "sector": "defensa"
+  },
+  {
     "nombre_entidad": "DIRECCION DE SANIDAD DE EJERCITO-DISPENSARIO MEDICO FLORENCIA",
     "total_contratos": 96,
     "valor_total": 19180798239.22,
@@ -7651,6 +7651,13 @@
     "sector": "deportes"
   },
   {
+    "nombre_entidad": "CENTRAL ADMINISTRATIVA Y CONTABLE BARRANQUILLA",
+    "total_contratos": 234,
+    "valor_total": 18567302215.7,
+    "valor_promedio": 79347445.36623932,
+    "sector": "defensa"
+  },
+  {
     "nombre_entidad": "MUNICIPIO DE SAN JUAN BAUTISTA DE GUACARI2",
     "total_contratos": 127,
     "valor_total": 18547461681.51,
@@ -7659,9 +7666,9 @@
   },
   {
     "nombre_entidad": "ALCALDIA DE CAICEDONIA",
-    "total_contratos": 305,
-    "valor_total": 18516117570.77,
-    "valor_promedio": 60708582.1992459,
+    "total_contratos": 306,
+    "valor_total": 18535419170.77,
+    "valor_promedio": 60573265.26395425,
     "sector": "Servicio Público"
   },
   {
@@ -7707,13 +7714,6 @@
     "sector": "Transporte"
   },
   {
-    "nombre_entidad": "CENTRAL ADMINISTRATIVA Y CONTABLE BARRANQUILLA",
-    "total_contratos": 229,
-    "valor_total": 18275257916.65,
-    "valor_promedio": 79804619.72336245,
-    "sector": "defensa"
-  },
-  {
     "nombre_entidad": "ALCALDIA DE FILANDIA",
     "total_contratos": 74,
     "valor_total": 18207420419.08,
@@ -7737,8 +7737,8 @@
   {
     "nombre_entidad": "ALCALDIA MUNICIPIO DE ANOLAIMA",
     "total_contratos": 222,
-    "valor_total": 18085819647.329998,
-    "valor_promedio": 81467656.06905405,
+    "valor_total": 18085819647.33,
+    "valor_promedio": 81467656.06905407,
     "sector": "No aplica/No pertenece"
   },
   {
@@ -7747,6 +7747,13 @@
     "valor_total": 18078444189.8,
     "valor_promedio": 94158563.48854166,
     "sector": "Servicio Público"
+  },
+  {
+    "nombre_entidad": "INSTITUCIÓN UNIVERSITARIA DE EL ESPINAL - UNIESPINAL",
+    "total_contratos": 50,
+    "valor_total": 18065105360.0,
+    "valor_promedio": 361302107.2,
+    "sector": "Educación Nacional"
   },
   {
     "nombre_entidad": "ALCALDIA MUNICIPAL DE MOGOTES",
@@ -7779,8 +7786,8 @@
   {
     "nombre_entidad": "INSTITUTO DEPARTAMENTAL DEL DEPORTE Y LA RECREACIÓN DEL DEPARTAMENTO DE ARAUCA",
     "total_contratos": 47,
-    "valor_total": 17656820289.38,
-    "valor_promedio": 375677027.43361706,
+    "valor_total": 17656820289.379997,
+    "valor_promedio": 375677027.43361694,
     "sector": "deportes"
   },
   {
@@ -7824,6 +7831,13 @@
     "valor_total": 17429713738.95,
     "valor_promedio": 181559518.11406252,
     "sector": "Servicio Público"
+  },
+  {
+    "nombre_entidad": "INSTITUTO DE HIDROLOGIA, METEOROLOGÍA Y ESTUDIOS AMBIENTALES",
+    "total_contratos": 38,
+    "valor_total": 17422543174.43,
+    "valor_promedio": 458487978.27447367,
+    "sector": "Ambiente y Desarrollo Sostenible"
   },
   {
     "nombre_entidad": "LA PROVINCIA ADMINISTRATIVA Y DE PLANIFICACION DEL AGUA BOSQUES Y EL TURISMO",
@@ -7882,13 +7896,6 @@
     "sector": "deportes"
   },
   {
-    "nombre_entidad": "SUPERINTENDENCIA DE VIGILANCIA Y SEGURIDAD PRIVADA - MD",
-    "total_contratos": 114,
-    "valor_total": 17119202823.09,
-    "valor_promedio": 150168445.81657895,
-    "sector": "defensa"
-  },
-  {
     "nombre_entidad": "CENTRAL ADMINISTRATIVA Y CONTABLE - CENAC -TUNJA",
     "total_contratos": 196,
     "valor_total": 17103393334.13,
@@ -7933,8 +7940,8 @@
   {
     "nombre_entidad": "CENAC YOPAL",
     "total_contratos": 161,
-    "valor_total": 16878300155.47,
-    "valor_promedio": 104834162.4563354,
+    "valor_total": 16878300155.470001,
+    "valor_promedio": 104834162.45633541,
     "sector": "defensa"
   },
   {
@@ -7980,13 +7987,6 @@
     "sector": "Ambiente y Desarrollo Sostenible"
   },
   {
-    "nombre_entidad": "INSTITUCIÓN UNIVERSITARIA DE EL ESPINAL - UNIESPINAL",
-    "total_contratos": 46,
-    "valor_total": 16705864990.0,
-    "valor_promedio": 363170978.04347825,
-    "sector": "Educación Nacional"
-  },
-  {
     "nombre_entidad": "VEEDURIA DISTRITAL",
     "total_contratos": 109,
     "valor_total": 16603885397.68,
@@ -8010,15 +8010,15 @@
   {
     "nombre_entidad": "ESCUELA NACIONAL DE CARABINEROS POLICIA NACIONAL",
     "total_contratos": 172,
-    "valor_total": 16526407652.31,
-    "valor_promedio": 96083765.42040697,
+    "valor_total": 16526407652.310001,
+    "valor_promedio": 96083765.42040698,
     "sector": "defensa"
   },
   {
     "nombre_entidad": "DEPARTAMENTO DE POLICIA GUAJIRA",
     "total_contratos": 108,
-    "valor_total": 16474405883.779999,
-    "valor_promedio": 152540795.22018516,
+    "valor_total": 16474405883.78,
+    "valor_promedio": 152540795.2201852,
     "sector": "defensa"
   },
   {
@@ -8059,8 +8059,8 @@
   {
     "nombre_entidad": "ALCALDIA MUNICIPIO DE NOCAIMA",
     "total_contratos": 167,
-    "valor_total": 16162686711.95,
-    "valor_promedio": 96782555.16137725,
+    "valor_total": 16162686711.949999,
+    "valor_promedio": 96782555.16137724,
     "sector": "Servicio Público"
   },
   {
@@ -8071,25 +8071,11 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "SENA REGIONAL TOLIMA 1",
-    "total_contratos": 195,
-    "valor_total": 16154543891.74,
-    "valor_promedio": 82843814.8294359,
-    "sector": "Trabajo"
-  },
-  {
     "nombre_entidad": "SECRETARÍA DISTRITAL DE CULTURA, RECREACIÓN Y DEPORTE",
     "total_contratos": 34,
     "valor_total": 16144806288.0,
     "valor_promedio": 474847243.7647059,
     "sector": "Cultura"
-  },
-  {
-    "nombre_entidad": "SENA REGIONAL DISTRITO CAPITAL Grupo Administrativo Intercentros CEET",
-    "total_contratos": 153,
-    "valor_total": 16107438065.57,
-    "valor_promedio": 105277372.9775817,
-    "sector": "Trabajo"
   },
   {
     "nombre_entidad": "MUNICIPIO DE BELEN DE UMBRIA",
@@ -8108,7 +8094,7 @@
   {
     "nombre_entidad": "EMPRESA DE DESARROLLO URBANO DE PEREIRA - EDUP",
     "total_contratos": 45,
-    "valor_total": 16027582732.62,
+    "valor_total": 16027582732.619999,
     "valor_promedio": 356168505.16933334,
     "sector": "Planeación"
   },
@@ -8188,6 +8174,13 @@
     "valor_total": 15535810380.119999,
     "valor_promedio": 152311866.47176468,
     "sector": "Servicio Público"
+  },
+  {
+    "nombre_entidad": "SENA REGIONAL TOLIMA 1",
+    "total_contratos": 185,
+    "valor_total": 15506160868.74,
+    "valor_promedio": 83817085.77697296,
+    "sector": "Trabajo"
   },
   {
     "nombre_entidad": "EMPRESA VIAL DEL MUNICIPIO DE ARAUQUITA EVIMAR E.I.C.E",
@@ -8337,6 +8330,13 @@
     "sector": "Trabajo"
   },
   {
+    "nombre_entidad": "SENA REGIONAL DISTRITO CAPITAL Grupo Administrativo Intercentros CEET",
+    "total_contratos": 139,
+    "valor_total": 14701045345.8,
+    "valor_promedio": 105762916.15683453,
+    "sector": "Trabajo"
+  },
+  {
     "nombre_entidad": "INSTITUTO DE MOVILIDAD DE PEREIRA",
     "total_contratos": 153,
     "valor_total": 14613328870.77,
@@ -8388,8 +8388,8 @@
   {
     "nombre_entidad": "INSTITUTO DEPARTAMENTAL DEL DEPORTE DE BOYACA",
     "total_contratos": 85,
-    "valor_total": 14290900836.699999,
-    "valor_promedio": 168128245.13764703,
+    "valor_total": 14290900836.7,
+    "valor_promedio": 168128245.13764706,
     "sector": "deportes"
   },
   {
@@ -8787,8 +8787,8 @@
   {
     "nombre_entidad": "UNIVERSIDAD PEDAGÓGICA NACIONAL",
     "total_contratos": 27,
-    "valor_total": 12275332564.779999,
-    "valor_promedio": 454641946.8437037,
+    "valor_total": 12275332564.78,
+    "valor_promedio": 454641946.84370375,
     "sector": "Educación Nacional"
   },
   {
@@ -8836,8 +8836,8 @@
   {
     "nombre_entidad": "SENA REGIONAL GUAVIARE",
     "total_contratos": 110,
-    "valor_total": 12019414905.380001,
-    "valor_promedio": 109267408.23072729,
+    "valor_total": 12019414905.38,
+    "valor_promedio": 109267408.23072727,
     "sector": "Educación Nacional"
   },
   {
@@ -8887,13 +8887,6 @@
     "total_contratos": 80,
     "valor_total": 11890644971.76,
     "valor_promedio": 148633062.147,
-    "sector": "Servicio Público"
-  },
-  {
-    "nombre_entidad": "RASES 8",
-    "total_contratos": 58,
-    "valor_total": 11853523728.04,
-    "valor_promedio": 204371098.75931036,
     "sector": "Servicio Público"
   },
   {
@@ -9121,6 +9114,13 @@
     "sector": "Salud y Protección Social"
   },
   {
+    "nombre_entidad": "RASES 8",
+    "total_contratos": 55,
+    "valor_total": 11195523728.04,
+    "valor_promedio": 203554976.87345457,
+    "sector": "Servicio Público"
+  },
+  {
     "nombre_entidad": "ALCALDIA DE GUATEQUE",
     "total_contratos": 112,
     "valor_total": 11146313254.85,
@@ -9177,13 +9177,6 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "INSTITUTO  DISTRITAL DE CIENCIA, BIOTECNOLOGIA E INNOVACIÓN EN SALUD - IDCBIS",
-    "total_contratos": 100,
-    "valor_total": 10717416811.56,
-    "valor_promedio": 107174168.11559999,
-    "sector": "Ciencia Tecnología"
-  },
-  {
     "nombre_entidad": "INSTITUTO NACIONAL DE FORMACION TECNICA PROFESIONAL DE SAN ANDRES Y PROVIDENCIA ISLAS",
     "total_contratos": 99,
     "valor_total": 10714392006.47,
@@ -9224,13 +9217,6 @@
     "valor_total": 10533512521.0,
     "valor_promedio": 178534110.52542374,
     "sector": "Tecnologías de la Información y las Comunicaciones"
-  },
-  {
-    "nombre_entidad": "SUPERVIGILANCIA - MD",
-    "total_contratos": 36,
-    "valor_total": 10525310893.66,
-    "valor_promedio": 292369747.0461111,
-    "sector": "defensa"
   },
   {
     "nombre_entidad": "SENA REGIONAL CALDAS - CENTRO DE PROCESOS INDUSTRIALES Y CONSTRUCCIÓN (OFICIAL)",
@@ -9466,8 +9452,8 @@
   {
     "nombre_entidad": "AGUAS DEL SOCORRO S.A. E.S.P.",
     "total_contratos": 5,
-    "valor_total": 9699170421.79,
-    "valor_promedio": 1939834084.3580003,
+    "valor_total": 9699170421.789999,
+    "valor_promedio": 1939834084.3579998,
     "sector": "Ambiente y Desarrollo Sostenible"
   },
   {
@@ -9640,9 +9626,9 @@
   },
   {
     "nombre_entidad": "POLICIA METROPOLITANA DE NEIVA",
-    "total_contratos": 41,
-    "valor_total": 8933945283.99,
-    "valor_promedio": 217901104.48756096,
+    "total_contratos": 39,
+    "valor_total": 8915945283.99,
+    "valor_promedio": 228613981.6407692,
     "sector": "defensa"
   },
   {
@@ -9702,6 +9688,13 @@
     "sector": "Ambiente y Desarrollo Sostenible"
   },
   {
+    "nombre_entidad": "INSTITUTO PARA EL FOMENTO DEL DEPORTE; LA RECREACION; EL APROVECHAMIENTO DEL TIEMPO LIBRE Y LA EDUCACION FISICA DE BARRANCABERMEJA",
+    "total_contratos": 124,
+    "valor_total": 8785727451.9,
+    "valor_promedio": 70852640.74112903,
+    "sector": "Servicio Público"
+  },
+  {
     "nombre_entidad": "SENA REGIONAL CUNDINAMARCA Grupo Administrativo CAE",
     "total_contratos": 78,
     "valor_total": 8774361595.36,
@@ -9721,13 +9714,6 @@
     "valor_total": 8770247311.57,
     "valor_promedio": 79729521.01427272,
     "sector": "No aplica/No pertenece"
-  },
-  {
-    "nombre_entidad": "INSTITUTO PARA EL FOMENTO DEL DEPORTE; LA RECREACION; EL APROVECHAMIENTO DEL TIEMPO LIBRE Y LA EDUCACION FISICA DE BARRANCABERMEJA",
-    "total_contratos": 122,
-    "valor_total": 8727727451.9,
-    "valor_promedio": 71538749.6057377,
-    "sector": "Servicio Público"
   },
   {
     "nombre_entidad": "NUEVA LICORERA DE BOYACA",
@@ -9753,8 +9739,8 @@
   {
     "nombre_entidad": "MUNICIPIO DE SILOS",
     "total_contratos": 58,
-    "valor_total": 8629723855.369999,
-    "valor_promedio": 148788342.3339655,
+    "valor_total": 8629723855.37,
+    "valor_promedio": 148788342.33396554,
     "sector": "No aplica/No pertenece"
   },
   {
@@ -9784,6 +9770,13 @@
     "valor_total": 8592943557.9,
     "valor_promedio": 136395929.4904762,
     "sector": "Servicio Público"
+  },
+  {
+    "nombre_entidad": "INSTITUTO MUNICIPAL PARA EL DESARROLLO Y LA PRACTICA DEL DEPORTE; LA RECREACIÓN Y EL APROVECHAMIENTO DEL TIEMPO LIBRE; INDER GUARNE",
+    "total_contratos": 42,
+    "valor_total": 8463116818.55,
+    "valor_promedio": 201502781.39404762,
+    "sector": "deportes"
   },
   {
     "nombre_entidad": "DTAO-FONAM",
@@ -9882,6 +9875,13 @@
     "valor_total": 8219979795.1,
     "valor_promedio": 96705644.64823529,
     "sector": "Trabajo"
+  },
+  {
+    "nombre_entidad": "INSTITUTO  DISTRITAL DE CIENCIA, BIOTECNOLOGIA E INNOVACIÓN EN SALUD - IDCBIS",
+    "total_contratos": 83,
+    "valor_total": 8212116651.0,
+    "valor_promedio": 98941164.46987952,
+    "sector": "Ciencia Tecnología"
   },
   {
     "nombre_entidad": "MUNICIPIO DE PUERTO NARE",
@@ -10038,13 +10038,6 @@
     "sector": "defensa"
   },
   {
-    "nombre_entidad": "INSTITUTO DE FINANCIAMIENTO, PROMOCION Y DESARROLLO DE CALDAS",
-    "total_contratos": 24,
-    "valor_total": 7730746412.0,
-    "valor_promedio": 322114433.8333333,
-    "sector": "No aplica/No pertenece"
-  },
-  {
     "nombre_entidad": "MUNICIPIO DE LENGUAZAQUE",
     "total_contratos": 85,
     "valor_total": 7710234882.44,
@@ -10094,6 +10087,13 @@
     "sector": "Trabajo"
   },
   {
+    "nombre_entidad": "INSTITUTO DE FINANCIAMIENTO, PROMOCION Y DESARROLLO DE CALDAS",
+    "total_contratos": 21,
+    "valor_total": 7599170688.0,
+    "valor_promedio": 361865270.85714287,
+    "sector": "No aplica/No pertenece"
+  },
+  {
     "nombre_entidad": "EMPRESA SOCIAL DEL ESTADO HOSPITAL NUESTRA SEÑORA DE LA CANDELARIA",
     "total_contratos": 149,
     "valor_total": 7559456637.1,
@@ -10131,8 +10131,8 @@
   {
     "nombre_entidad": "E.S.E. HOSPITAL PEDRO NEL CARDONA",
     "total_contratos": 81,
-    "valor_total": 7496277844.56,
-    "valor_promedio": 92546640.0562963,
+    "valor_total": 7496277844.559999,
+    "valor_promedio": 92546640.05629629,
     "sector": "Salud y Protección Social"
   },
   {
@@ -10304,13 +10304,6 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "INSTITUTO MUNICIPAL PARA EL DESARROLLO Y LA PRACTICA DEL DEPORTE; LA RECREACIÓN Y EL APROVECHAMIENTO DEL TIEMPO LIBRE; INDER GUARNE",
-    "total_contratos": 39,
-    "valor_total": 6997286941.55,
-    "valor_promedio": 179417613.88589743,
-    "sector": "deportes"
-  },
-  {
     "nombre_entidad": "EMPRESA DE DESARROLLO Y RENOVACIÓN MUNICIPAL DE BURITICÁ ENTIDAD",
     "total_contratos": 9,
     "valor_total": 6979221780.7,
@@ -10479,13 +10472,6 @@
     "sector": "deportes"
   },
   {
-    "nombre_entidad": "ECSAN",
-    "total_contratos": 56,
-    "valor_total": 6611398361.07,
-    "valor_promedio": 118060685.01910713,
-    "sector": "defensa"
-  },
-  {
     "nombre_entidad": "COMISIÓN DE REGULACIÓN DE AGUA POTABLE Y SANEAMIENTO BÁSICO.",
     "total_contratos": 125,
     "valor_total": 6606286238.45,
@@ -10647,6 +10633,20 @@
     "sector": "Salud y Protección Social"
   },
   {
+    "nombre_entidad": "ECSAN",
+    "total_contratos": 52,
+    "valor_total": 6091311980.07,
+    "valor_promedio": 117140615.00134614,
+    "sector": "defensa"
+  },
+  {
+    "nombre_entidad": "INSTITUTO MUNICIPAL DE CULTURA; RECREACION Y DEPORTE DE ZIPAQUIRA",
+    "total_contratos": 66,
+    "valor_total": 6090117483.26,
+    "valor_promedio": 92274507.32212122,
+    "sector": "deportes"
+  },
+  {
     "nombre_entidad": "INSTITUTO DE TRANSITO Y TRANSPORTE DE ACACIAS",
     "total_contratos": 56,
     "valor_total": 6077775412.48,
@@ -10698,7 +10698,7 @@
   {
     "nombre_entidad": "DIRECCIÓN DE INCORPORACIÓN-DINCO",
     "total_contratos": 20,
-    "valor_total": 5946234029.44,
+    "valor_total": 5946234029.440001,
     "valor_promedio": 297311701.472,
     "sector": "defensa"
   },
@@ -10715,6 +10715,13 @@
     "valor_total": 5942186510.98,
     "valor_promedio": 1188437302.1959999,
     "sector": "Salud y Protección Social"
+  },
+  {
+    "nombre_entidad": "INSTITUTO DE LA JUVENTUD; EL DEPORTE; LA RECREACION; EL APROVECHAMIENTO DEL TIEMPO LIBRE Y LA EDUCACION EXTRAESCOLAR DEL MUNICIPIO DE TUNJA",
+    "total_contratos": 59,
+    "valor_total": 5890406281.78,
+    "valor_promedio": 99837394.60644068,
+    "sector": "deportes"
   },
   {
     "nombre_entidad": "ALCALDIA MUNICIPIO DE CALDAS BOYACÁ",
@@ -10738,11 +10745,11 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "INSTITUTO DE LA JUVENTUD; EL DEPORTE; LA RECREACION; EL APROVECHAMIENTO DEL TIEMPO LIBRE Y LA EDUCACION EXTRAESCOLAR DEL MUNICIPIO DE TUNJA",
-    "total_contratos": 57,
-    "valor_total": 5863017781.78,
-    "valor_promedio": 102859961.08385964,
-    "sector": "deportes"
+    "nombre_entidad": "SUPERVIGILANCIA - MD",
+    "total_contratos": 27,
+    "valor_total": 5868554047.66,
+    "valor_promedio": 217353853.61703703,
+    "sector": "defensa"
   },
   {
     "nombre_entidad": "MUNICIPIO DE PACORA",
@@ -10878,11 +10885,11 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "CENAC BARRANQUILLA",
-    "total_contratos": 55,
-    "valor_total": 5524083281.74,
-    "valor_promedio": 100437877.84981818,
-    "sector": "defensa"
+    "nombre_entidad": "CÁRCEL Y PENITENCIARIA DE MEDIA SEGURIDAD DE MANIZALES",
+    "total_contratos": 123,
+    "valor_total": 5526814892.78,
+    "valor_promedio": 44933454.41284553,
+    "sector": "Ley de Justicia"
   },
   {
     "nombre_entidad": "ESTABLECIMIENTO PENITENCIARIO Y CARCELARIO DE PALMIRA",
@@ -10927,10 +10934,10 @@
     "sector": "defensa"
   },
   {
-    "nombre_entidad": "CÁRCEL Y PENITENCIARIA DE MEDIA SEGURIDAD DE MANIZALES",
-    "total_contratos": 121,
-    "valor_total": 5448467654.78,
-    "valor_promedio": 45028658.30396694,
+    "nombre_entidad": "CÁRCEL Y PENITENCIARIA DE MEDIA SEGURIDAD DE NEIVA",
+    "total_contratos": 112,
+    "valor_total": 5448882718.0,
+    "valor_promedio": 48650738.553571425,
     "sector": "Ley de Justicia"
   },
   {
@@ -10939,13 +10946,6 @@
     "valor_total": 5444226569.65,
     "valor_promedio": 102721256.03113207,
     "sector": "Educación Nacional"
-  },
-  {
-    "nombre_entidad": "CÁRCEL Y PENITENCIARIA DE MEDIA SEGURIDAD DE NEIVA",
-    "total_contratos": 111,
-    "valor_total": 5438882718.0,
-    "valor_promedio": 48998943.4054054,
-    "sector": "Ley de Justicia"
   },
   {
     "nombre_entidad": "SENA REGIONAL HUILA GRUPO ADMINISTRATIVO CDATH",
@@ -11074,6 +11074,13 @@
     "sector": "deportes"
   },
   {
+    "nombre_entidad": "CENAC BARRANQUILLA",
+    "total_contratos": 50,
+    "valor_total": 5232038982.69,
+    "valor_promedio": 104640779.6538,
+    "sector": "defensa"
+  },
+  {
     "nombre_entidad": "UNIDAD PRESTADORA DE SALUD META POLICÍA NACIONAL",
     "total_contratos": 100,
     "valor_total": 5219402514.3,
@@ -11090,8 +11097,8 @@
   {
     "nombre_entidad": "EMPRESA DE SERVICIOS PUBLICOS DE SAN FRANCISCO ANTIOQUIA**",
     "total_contratos": 35,
-    "valor_total": 5196865249.639999,
-    "valor_promedio": 148481864.27542856,
+    "valor_total": 5196865249.64,
+    "valor_promedio": 148481864.2754286,
     "sector": "Servicio Público"
   },
   {
@@ -11410,13 +11417,6 @@
     "sector": "Transporte"
   },
   {
-    "nombre_entidad": "INSTITUTO TOLIMENSE DE FORMACION TECNICA PROFESIONAL",
-    "total_contratos": 19,
-    "valor_total": 4698343004.0,
-    "valor_promedio": 247281210.7368421,
-    "sector": "Educación Nacional"
-  },
-  {
     "nombre_entidad": "ESE HOSPITAL LOCAL SAN JUAN DE DIOS",
     "total_contratos": 14,
     "valor_total": 4683833629.0,
@@ -11550,13 +11550,6 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "UNINTEP",
-    "total_contratos": 49,
-    "valor_total": 4443458218.01,
-    "valor_promedio": 90682820.7757143,
-    "sector": "Educación Nacional"
-  },
-  {
     "nombre_entidad": "E.S.E CENTRO HOSPITAL LUIS ANTONIO MONTERO",
     "total_contratos": 175,
     "valor_total": 4438367576.07,
@@ -11569,13 +11562,6 @@
     "valor_total": 4407248677.309999,
     "valor_promedio": 2203624338.6549997,
     "sector": "Salud y Protección Social"
-  },
-  {
-    "nombre_entidad": "INSTITUTO MUNICIPAL DE CULTURA; RECREACION Y DEPORTE DE ZIPAQUIRA",
-    "total_contratos": 61,
-    "valor_total": 4405937362.26,
-    "valor_promedio": 72228481.3485246,
-    "sector": "deportes"
   },
   {
     "nombre_entidad": "ESM ESCUELA MILITAR DE AVIACION",
@@ -11667,6 +11653,13 @@
     "valor_total": 4284047548.52,
     "valor_promedio": 65908423.82338461,
     "sector": "agricultura"
+  },
+  {
+    "nombre_entidad": "UNINTEP",
+    "total_contratos": 46,
+    "valor_total": 4248899593.01,
+    "valor_promedio": 92367382.45673914,
+    "sector": "Educación Nacional"
   },
   {
     "nombre_entidad": "EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN ANTONIO DE CISNEROS",
@@ -12082,6 +12075,13 @@
     "sector": "Salud y Protección Social"
   },
   {
+    "nombre_entidad": "INSTITUTO MUNICIPAL DE DEPORTE Y RECREACION DE CAJICA",
+    "total_contratos": 50,
+    "valor_total": 3629584735.6,
+    "valor_promedio": 72591694.712,
+    "sector": "deportes"
+  },
+  {
     "nombre_entidad": "ALCALDIA LOCAL CONTINENTE EL PAILON DEL DISTRITO DE BUENAVENTURA",
     "total_contratos": 20,
     "valor_total": 3620650512.01,
@@ -12185,6 +12185,13 @@
     "valor_total": 3489890478.86,
     "valor_promedio": 46531873.051466666,
     "sector": "Salud y Protección Social"
+  },
+  {
+    "nombre_entidad": "ICRD",
+    "total_contratos": 33,
+    "valor_total": 3488233230.66,
+    "valor_promedio": 105704037.29272726,
+    "sector": "Cultura"
   },
   {
     "nombre_entidad": "INSTITUTO MUNICIPAL DE CULTURA Y TURISMO DE TENJO",
@@ -12299,25 +12306,18 @@
     "sector": "Salud y Protección Social"
   },
   {
+    "nombre_entidad": "INSTITUTO TOLIMENSE DE FORMACION TECNICA PROFESIONAL",
+    "total_contratos": 15,
+    "valor_total": 3339102634.0,
+    "valor_promedio": 222606842.26666668,
+    "sector": "Educación Nacional"
+  },
+  {
     "nombre_entidad": "EMPRESA SOCIAL DEL ESTADO HOSPITAL EL CARMEN 1",
     "total_contratos": 15,
     "valor_total": 3332419759.0,
     "valor_promedio": 222161317.26666668,
     "sector": "Salud y Protección Social"
-  },
-  {
-    "nombre_entidad": "IU. Digital",
-    "total_contratos": 33,
-    "valor_total": 3328364967.01,
-    "valor_promedio": 100859544.4548485,
-    "sector": "Educación Nacional"
-  },
-  {
-    "nombre_entidad": "ICRD",
-    "total_contratos": 32,
-    "valor_total": 3323807230.66,
-    "valor_promedio": 103868975.958125,
-    "sector": "Cultura"
   },
   {
     "nombre_entidad": "GOBERNACION DEL VALLE- SECRETARIA DE MUJER, EQUIDAD DE GENERO Y DIVERSIDAD SEXUAL",
@@ -12495,13 +12495,6 @@
     "sector": "Ley de Justicia"
   },
   {
-    "nombre_entidad": "INSTITUTO MUNICIPAL DE DEPORTE Y RECREACION DE CAJICA",
-    "total_contratos": 48,
-    "valor_total": 3099471863.6,
-    "valor_promedio": 64572330.49166667,
-    "sector": "deportes"
-  },
-  {
     "nombre_entidad": "ESE SAN BLAS DE MORROA.",
     "total_contratos": 115,
     "valor_total": 3087633927.0,
@@ -12528,6 +12521,13 @@
     "valor_total": 3065493449.01,
     "valor_promedio": 66641161.935,
     "sector": "Transporte"
+  },
+  {
+    "nombre_entidad": "IU. Digital",
+    "total_contratos": 28,
+    "valor_total": 3064540967.01,
+    "valor_promedio": 109447891.67892858,
+    "sector": "Educación Nacional"
   },
   {
     "nombre_entidad": "ARMADA NACIONAL DE COLOMBIA DISPENSARIO MÉDICO NIVEL I BAHÍA MÁLAGA",
@@ -12586,6 +12586,13 @@
     "sector": "Transporte"
   },
   {
+    "nombre_entidad": "DEPARTAMENTO ADMINISTRATIVO DE FUNCIÓN PÚBLICA DE CUNDINAMARCA",
+    "total_contratos": 43,
+    "valor_total": 3006741776.72,
+    "valor_promedio": 69924227.3655814,
+    "sector": "Servicio Público"
+  },
+  {
     "nombre_entidad": "INSTITUTO MUNICIPAL DE DEPORTE Y RECREACION IMDER",
     "total_contratos": 58,
     "valor_total": 2998809043.58,
@@ -12605,13 +12612,6 @@
     "valor_total": 2977775294.5299997,
     "valor_promedio": 54141368.99145454,
     "sector": "Trabajo"
-  },
-  {
-    "nombre_entidad": "INSTITUTO DE CULTURA; RECREACION Y DEPORTE DE PITALITO",
-    "total_contratos": 9,
-    "valor_total": 2940516991.05,
-    "valor_promedio": 326724110.1166667,
-    "sector": "Cultura"
   },
   {
     "nombre_entidad": "ALCALDIA MUNICIPAL CONTRATACION SANTANDER",
@@ -12635,17 +12635,10 @@
     "sector": "Salud y Protección Social"
   },
   {
-    "nombre_entidad": "DEPARTAMENTO ADMINISTRATIVO DE FUNCIÓN PÚBLICA DE CUNDINAMARCA",
-    "total_contratos": 42,
-    "valor_total": 2881397784.38,
-    "valor_promedio": 68604709.15190476,
-    "sector": "Servicio Público"
-  },
-  {
     "nombre_entidad": "CONSEJO PROFESIONAL NACIONAL DE ARQUITECTURA Y SUS PROFESIONES AUXILIARES",
     "total_contratos": 120,
-    "valor_total": 2866415564.57,
-    "valor_promedio": 23886796.37141667,
+    "valor_total": 2866415564.5699997,
+    "valor_promedio": 23886796.371416666,
     "sector": "Vivienda, Ciudad y Territorio"
   },
   {
@@ -12740,6 +12733,13 @@
     "sector": "Servicio Público"
   },
   {
+    "nombre_entidad": "INSTITUTO DE CULTURA; RECREACION Y DEPORTE DE PITALITO",
+    "total_contratos": 8,
+    "valor_total": 2776090991.05,
+    "valor_promedio": 347011373.88125,
+    "sector": "Cultura"
+  },
+  {
     "nombre_entidad": "INSTITUTO DEPARTAMENTAL DE CULTURA DEL META",
     "total_contratos": 47,
     "valor_total": 2771741115.5299997,
@@ -12749,16 +12749,9 @@
   {
     "nombre_entidad": "ALCALDIA MUNICIPIO DE SATIVASUR",
     "total_contratos": 43,
-    "valor_total": 2762133484.97,
-    "valor_promedio": 64235662.44116279,
+    "valor_total": 2762133484.9700003,
+    "valor_promedio": 64235662.441162795,
     "sector": "Servicio Público"
-  },
-  {
-    "nombre_entidad": "DEPARTAMENTO DE POLICIA SAN ANDRES, PROVIDENCIA Y SANTA CATALINA",
-    "total_contratos": 15,
-    "valor_total": 2753722290.2799997,
-    "valor_promedio": 183581486.01866665,
-    "sector": "defensa"
   },
   {
     "nombre_entidad": "ESE HOSPITAL SAN JUAN DE DIOS DE ITUANGO",
@@ -12985,18 +12978,18 @@
     "sector": "defensa"
   },
   {
+    "nombre_entidad": "ALCALDIA MUNICIPIO DE LA CAPILLA",
+    "total_contratos": 51,
+    "valor_total": 2457291885.75,
+    "valor_promedio": 48182193.8382353,
+    "sector": "Servicio Público"
+  },
+  {
     "nombre_entidad": "CENTRAL DE TRANSPORTES ESTACION CUCUTA",
     "total_contratos": 36,
     "valor_total": 2454328953.3,
     "valor_promedio": 68175804.25833334,
     "sector": "Transporte"
-  },
-  {
-    "nombre_entidad": "ALCALDIA MUNICIPIO DE LA CAPILLA",
-    "total_contratos": 50,
-    "valor_total": 2427291885.75,
-    "valor_promedio": 48545837.715,
-    "sector": "Servicio Público"
   },
   {
     "nombre_entidad": "EMPRESA COLOMBIANA DE PETROLEOS",
@@ -13090,13 +13083,6 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "INSTITUTO MUNICIPAL PARA EL DESARROLLO Y LA PRACTICA DEL DEPORTE, LA RECREACIÓN Y EL APROVECHAMIENTO DEL TIEMPO LIBRE, INDER GUARNE",
-    "total_contratos": 10,
-    "valor_total": 2333444965.0,
-    "valor_promedio": 233344496.5,
-    "sector": "deportes"
-  },
-  {
     "nombre_entidad": "IMDERS SIBATÉ",
     "total_contratos": 22,
     "valor_total": 2333050547.49,
@@ -13186,6 +13172,13 @@
     "valor_total": 2236104909.0,
     "valor_promedio": 745368303.0,
     "sector": "Salud y Protección Social"
+  },
+  {
+    "nombre_entidad": "DEPARTAMENTO DE POLICIA SAN ANDRES, PROVIDENCIA Y SANTA CATALINA",
+    "total_contratos": 6,
+    "valor_total": 2231293984.2799997,
+    "valor_promedio": 371882330.7133333,
+    "sector": "defensa"
   },
   {
     "nombre_entidad": "ALCALDIA MUNICIPAL DE IZA",
@@ -13335,6 +13328,13 @@
     "sector": "Salud y Protección Social"
   },
   {
+    "nombre_entidad": "Institución Universitaria Oriente de Caldas - UNIOC",
+    "total_contratos": 98,
+    "valor_total": 2097893338.3700001,
+    "valor_promedio": 21407074.88132653,
+    "sector": "Educación Nacional"
+  },
+  {
     "nombre_entidad": "MUNICIPIO DE CHARALA",
     "total_contratos": 45,
     "valor_total": 2088157563.1,
@@ -13363,25 +13363,11 @@
     "sector": "Industria"
   },
   {
-    "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-SECRETARÍA DE LA FUNCIÓN PÚBLICA",
-    "total_contratos": 11,
-    "valor_total": 2068607766.4,
-    "valor_promedio": 188055251.4909091,
-    "sector": "Servicio Público"
-  },
-  {
     "nombre_entidad": "REGIÓN ADMINISTRATIVA Y DE PLANIFICACIÓN RAP - EJE CAFETERO",
     "total_contratos": 28,
     "valor_total": 2055038949.0,
     "valor_promedio": 73394248.17857143,
     "sector": "Planeación"
-  },
-  {
-    "nombre_entidad": "Institución Universitaria Oriente de Caldas - UNIOC",
-    "total_contratos": 90,
-    "valor_total": 2025391318.41,
-    "valor_promedio": 22504347.982333336,
-    "sector": "Educación Nacional"
   },
   {
     "nombre_entidad": "CONTRALORIA DISTRITAL DE SANTA MARTA",
@@ -13447,6 +13433,13 @@
     "sector": "Educación Nacional"
   },
   {
+    "nombre_entidad": "DEPARTAMENTO DE CUNDINAMARCA-SECRETARÍA DE LA FUNCIÓN PÚBLICA",
+    "total_contratos": 10,
+    "valor_total": 1943263774.06,
+    "valor_promedio": 194326377.406,
+    "sector": "Servicio Público"
+  },
+  {
     "nombre_entidad": "HOSPITAL DEPARTAMENTAL MARIO CORREA RENGIFO ESE",
     "total_contratos": 1,
     "valor_total": 1921255000.0,
@@ -13459,13 +13452,6 @@
     "valor_total": 1917089999.6,
     "valor_promedio": 479272499.9,
     "sector": "Ciencia Tecnología"
-  },
-  {
-    "nombre_entidad": "INSTITUTO MUNICIPAL DE CULTURA, RECREACION Y DEPORTE DE ZIPAQUIRA",
-    "total_contratos": 7,
-    "valor_total": 1916167765.0,
-    "valor_promedio": 273738252.14285713,
-    "sector": "deportes"
   },
   {
     "nombre_entidad": "EMPRESA DE SERVICIOS PUBLICOS DE LEJANIAS META - ESPL",
@@ -13685,17 +13671,10 @@
     "sector": "Industria"
   },
   {
-    "nombre_entidad": "IES CINOC",
-    "total_contratos": 51,
-    "valor_total": 1739175049.11,
-    "valor_promedio": 34101471.551176466,
-    "sector": "Educación Nacional"
-  },
-  {
     "nombre_entidad": "REDDI COLOMBIA",
     "total_contratos": 87,
-    "valor_total": 1739045969.61,
-    "valor_promedio": 19989034.133448273,
+    "valor_total": 1739045969.6100001,
+    "valor_promedio": 19989034.133448277,
     "sector": "Ciencia Tecnología"
   },
   {
@@ -13743,8 +13722,8 @@
   {
     "nombre_entidad": "CARCEL Y PENITENCIARIA DE MEDIA SEGURIDAD DE DUITAMA",
     "total_contratos": 70,
-    "valor_total": 1708937636.1200001,
-    "valor_promedio": 24413394.801714286,
+    "valor_total": 1708937636.12,
+    "valor_promedio": 24413394.801714282,
     "sector": "Ley de Justicia"
   },
   {
@@ -13795,6 +13774,13 @@
     "valor_total": 1679390728.0,
     "valor_promedio": 104961920.5,
     "sector": "Ciencia Tecnología"
+  },
+  {
+    "nombre_entidad": "IES CINOC",
+    "total_contratos": 45,
+    "valor_total": 1675225221.05,
+    "valor_promedio": 37227227.134444445,
+    "sector": "Educación Nacional"
   },
   {
     "nombre_entidad": "INSTITUTO MUNICIPAL DE TRANSITO Y TRANSPORTEDE SOLEDAD",
@@ -14037,8 +14023,8 @@
   {
     "nombre_entidad": "MUNICIPIO DE FIRAVITOBA",
     "total_contratos": 29,
-    "valor_total": 1505858259.93,
-    "valor_promedio": 51926146.894137934,
+    "valor_total": 1505858259.9299998,
+    "valor_promedio": 51926146.89413793,
     "sector": "No aplica/No pertenece"
   },
   {
@@ -14047,6 +14033,13 @@
     "valor_total": 1501028049.3,
     "valor_promedio": 1501028049.3,
     "sector": "No aplica/No pertenece"
+  },
+  {
+    "nombre_entidad": "CARCEL Y PENITENCIARIA DE MEDIA SEGURIDAD DE ANSERMA",
+    "total_contratos": 170,
+    "valor_total": 1485947188.5,
+    "valor_promedio": 8740865.814705882,
+    "sector": "Ley de Justicia"
   },
   {
     "nombre_entidad": "EMPRESA SOCIAL DEL ESTADO HOSPITAL SANTA ANA NIVEL I",
@@ -14110,13 +14103,6 @@
     "valor_total": 1464008914.32,
     "valor_promedio": 37538690.11076923,
     "sector": "Industria"
-  },
-  {
-    "nombre_entidad": "INSDEPORTES CAJICA",
-    "total_contratos": 19,
-    "valor_total": 1456235072.74,
-    "valor_promedio": 76643951.1968421,
-    "sector": "deportes"
   },
   {
     "nombre_entidad": "CONCEJO MUNICIPAL DE MONTERIA",
@@ -14189,13 +14175,6 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "Secretaría de Gobierno, Convivencia y Seguridad - Alcaldía de Tuluá",
-    "total_contratos": 10,
-    "valor_total": 1421379644.0,
-    "valor_promedio": 142137964.4,
-    "sector": "Servicio Público"
-  },
-  {
     "nombre_entidad": "FOMINDETER",
     "total_contratos": 4,
     "valor_total": 1418070024.8899999,
@@ -14215,13 +14194,6 @@
     "valor_total": 1417279617.0,
     "valor_promedio": 472426539.0,
     "sector": "Educación Nacional"
-  },
-  {
-    "nombre_entidad": "UNIDAD AESPE",
-    "total_contratos": 19,
-    "valor_total": 1411877413.0,
-    "valor_promedio": 74309337.5263158,
-    "sector": "Trabajo"
   },
   {
     "nombre_entidad": "HOSPITAL SAN ANTONIO E.S.E DE HERVEO TOLIMA",
@@ -14278,13 +14250,6 @@
     "valor_total": 1394026930.0,
     "valor_promedio": 41000792.058823526,
     "sector": "Servicio Público"
-  },
-  {
-    "nombre_entidad": "CARCEL Y PENITENCIARIA DE MEDIA SEGURIDAD DE ANSERMA",
-    "total_contratos": 163,
-    "valor_total": 1392110022.5,
-    "valor_promedio": 8540552.285276074,
-    "sector": "Ley de Justicia"
   },
   {
     "nombre_entidad": "EPMSC RIOHACHA",
@@ -14518,6 +14483,13 @@
     "sector": "No aplica/No pertenece"
   },
   {
+    "nombre_entidad": "UNIDAD AESPE",
+    "total_contratos": 16,
+    "valor_total": 1235265327.0,
+    "valor_promedio": 77204082.9375,
+    "sector": "Trabajo"
+  },
+  {
     "nombre_entidad": "ACI Medellín",
     "total_contratos": 11,
     "valor_total": 1232934869.0,
@@ -14581,13 +14553,6 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "CPMS NEIVA",
-    "total_contratos": 18,
-    "valor_total": 1201693051.0,
-    "valor_promedio": 66760725.05555555,
-    "sector": "Ley de Justicia"
-  },
-  {
     "nombre_entidad": "CONTRALORIA DISTRITAL DE CARTAGENA DE INDIAS",
     "total_contratos": 29,
     "valor_total": 1201575280.01,
@@ -14621,6 +14586,13 @@
     "valor_total": 1191770182.0,
     "valor_promedio": 51816094.86956522,
     "sector": "deportes"
+  },
+  {
+    "nombre_entidad": "CPMS NEIVA",
+    "total_contratos": 17,
+    "valor_total": 1191693051.0,
+    "valor_promedio": 70099591.23529412,
+    "sector": "Ley de Justicia"
   },
   {
     "nombre_entidad": "INSTITUTO DE DEPORTE CULTURA Y TURISMO DE SUBACHOQUE",
@@ -15031,8 +15003,8 @@
   {
     "nombre_entidad": "CONTRALORIA GENERAL DE LA REPUBLICA- CGR- DEPARTAMENTAL GUAJIRA",
     "total_contratos": 37,
-    "valor_total": 1021841140.91,
-    "valor_promedio": 27617328.1327027,
+    "valor_total": 1021841140.9100001,
+    "valor_promedio": 27617328.132702705,
     "sector": "No aplica/No pertenece"
   },
   {
@@ -15055,13 +15027,6 @@
     "valor_total": 1019397073.0,
     "valor_promedio": 84949756.08333333,
     "sector": "Salud y Protección Social"
-  },
-  {
-    "nombre_entidad": "ESTABLECIMIENTO PENITENCIARIO DE MEDIANA SEGURIDAD Y CARCELARIO DE MANIZALES",
-    "total_contratos": 22,
-    "valor_total": 1017607580.13,
-    "valor_promedio": 46254890.00590909,
-    "sector": "Ley de Justicia"
   },
   {
     "nombre_entidad": "CARCEL Y PENITENCIARIA DE MEDIANA  SEGURIDAD DE CHOCONTA",
@@ -15120,6 +15085,13 @@
     "sector": "deportes"
   },
   {
+    "nombre_entidad": "INSTITUTO DEPARTAMENTAL DE CULTURA; DEPORTE Y TURISMO DEL CAQUETA",
+    "total_contratos": 30,
+    "valor_total": 982887818.0,
+    "valor_promedio": 32762927.266666666,
+    "sector": "deportes"
+  },
+  {
     "nombre_entidad": "ALCALDIA MUNICIPAL DE PUENTE NACIONAL",
     "total_contratos": 7,
     "valor_total": 981652333.0799999,
@@ -15132,6 +15104,13 @@
     "valor_total": 980009863.0,
     "valor_promedio": 980009863.0,
     "sector": "Salud y Protección Social"
+  },
+  {
+    "nombre_entidad": "Secretaría de Gobierno, Convivencia y Seguridad - Alcaldía de Tuluá",
+    "total_contratos": 6,
+    "valor_total": 977443720.0,
+    "valor_promedio": 162907286.66666666,
+    "sector": "Servicio Público"
   },
   {
     "nombre_entidad": "BATALLON DE INFANTERIA DE SELVA No 49",
@@ -15176,6 +15155,13 @@
     "sector": "defensa"
   },
   {
+    "nombre_entidad": "ESTABLECIMIENTO PENITENCIARIO DE MEDIANA SEGURIDAD Y CARCELARIO DE MANIZALES",
+    "total_contratos": 20,
+    "valor_total": 939260342.13,
+    "valor_promedio": 46963017.1065,
+    "sector": "Ley de Justicia"
+  },
+  {
     "nombre_entidad": "INSTITUTO DE DEPORTES Y RECREACION DE BARBOSA ANTIOQUIA",
     "total_contratos": 34,
     "valor_total": 935044657.48,
@@ -15194,6 +15180,13 @@
     "total_contratos": 15,
     "valor_total": 929608581.39,
     "valor_promedio": 61973905.426,
+    "sector": "deportes"
+  },
+  {
+    "nombre_entidad": "INSDEPORTES CAJICA",
+    "total_contratos": 17,
+    "valor_total": 926122200.74,
+    "valor_promedio": 54477776.51411765,
     "sector": "deportes"
   },
   {
@@ -15267,13 +15260,6 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "INSTITUTO DEPARTAMENTAL DE CULTURA; DEPORTE Y TURISMO DEL CAQUETA",
-    "total_contratos": 27,
-    "valor_total": 897087818.0,
-    "valor_promedio": 33225474.740740743,
-    "sector": "deportes"
-  },
-  {
     "nombre_entidad": "COOAGUAS DE PUEBLO NUEVO E.S.P.",
     "total_contratos": 1,
     "valor_total": 895815451.0,
@@ -15283,8 +15269,8 @@
   {
     "nombre_entidad": "CPMS SANTA MARTA",
     "total_contratos": 67,
-    "valor_total": 895775649.68,
-    "valor_promedio": 13369785.816119403,
+    "valor_total": 895775649.6800001,
+    "valor_promedio": 13369785.816119405,
     "sector": "Ley de Justicia"
   },
   {
@@ -15358,6 +15344,13 @@
     "sector": "No aplica/No pertenece"
   },
   {
+    "nombre_entidad": "INSTITUTO MUNICIPAL PARA EL DESARROLLO Y LA PRACTICA DEL DEPORTE, LA RECREACIÓN Y EL APROVECHAMIENTO DEL TIEMPO LIBRE, INDER GUARNE",
+    "total_contratos": 7,
+    "valor_total": 867615088.0,
+    "valor_promedio": 123945012.57142857,
+    "sector": "deportes"
+  },
+  {
     "nombre_entidad": "ESE CENTRO DE SALUD SANTO ECCEHOMO",
     "total_contratos": 2,
     "valor_total": 866777321.0,
@@ -15365,10 +15358,17 @@
     "sector": "Salud y Protección Social"
   },
   {
+    "nombre_entidad": "INSTITUTO MUNICIPAL PARA EL TURISMO; LA CULTURA; LA RECREACIÓN Y EL DEPORTE DE VILLETA",
+    "total_contratos": 32,
+    "valor_total": 865095013.0,
+    "valor_promedio": 27034219.15625,
+    "sector": "Servicio Público"
+  },
+  {
     "nombre_entidad": "CONTRALORIA DEPARTAMENTAL DEL META",
     "total_contratos": 32,
-    "valor_total": 863859841.0799999,
-    "valor_promedio": 26995620.033749998,
+    "valor_total": 863859841.08,
+    "valor_promedio": 26995620.03375,
     "sector": "Servicio Público"
   },
   {
@@ -15694,13 +15694,6 @@
     "sector": "Salud y Protección Social"
   },
   {
-    "nombre_entidad": "INSTITUTO MUNICIPAL PARA EL TURISMO; LA CULTURA; LA RECREACIÓN Y EL DEPORTE DE VILLETA",
-    "total_contratos": 29,
-    "valor_total": 769095013.0,
-    "valor_promedio": 26520517.689655174,
-    "sector": "Servicio Público"
-  },
-  {
     "nombre_entidad": "PERSONERIA MUNICIPAL DE TOCANCIPA",
     "total_contratos": 35,
     "valor_total": 767615352.0,
@@ -15771,14 +15764,14 @@
     "sector": "Ambiente y Desarrollo Sostenible"
   },
   {
-    "nombre_entidad": "E.S.E. HOSPITAL UNIVERSITARIO HERNANDO MONCALEANO PERDOMO DE NEIVA",
+    "nombre_entidad": "EMPRESA SOCIAL DEL ESTADO E.S.E. CENTRO DE SALUD COTORRA",
     "total_contratos": 1,
     "valor_total": 750000000.0,
     "valor_promedio": 750000000.0,
     "sector": "Salud y Protección Social"
   },
   {
-    "nombre_entidad": "EMPRESA SOCIAL DEL ESTADO E.S.E. CENTRO DE SALUD COTORRA",
+    "nombre_entidad": "E.S.E. HOSPITAL UNIVERSITARIO HERNANDO MONCALEANO PERDOMO DE NEIVA",
     "total_contratos": 1,
     "valor_total": 750000000.0,
     "valor_promedio": 750000000.0,
@@ -16261,13 +16254,6 @@
     "sector": "Ambiente y Desarrollo Sostenible"
   },
   {
-    "nombre_entidad": "ALCADIA MUNICIPIO DE LA CAPILLA",
-    "total_contratos": 16,
-    "valor_total": 657871428.79,
-    "valor_promedio": 41116964.299375,
-    "sector": "Servicio Público"
-  },
-  {
     "nombre_entidad": "ESE GIOVANI CRISTINI",
     "total_contratos": 2,
     "valor_total": 657803526.0,
@@ -16315,6 +16301,13 @@
     "valor_total": 644706942.5,
     "valor_promedio": 28030736.63043478,
     "sector": "Trabajo"
+  },
+  {
+    "nombre_entidad": "EMPRESA PUEBLORRIQUEÑA DE ACUEDUCTO; ALCANTARILLADO Y ASEO S.A E.S.P",
+    "total_contratos": 12,
+    "valor_total": 641482674.0,
+    "valor_promedio": 53456889.5,
+    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "ESE HOSPITAL LOCAL DE SITIONUEVO",
@@ -16371,6 +16364,13 @@
     "valor_total": 628227215.64,
     "valor_promedio": 6345729.450909091,
     "sector": "Ley de Justicia"
+  },
+  {
+    "nombre_entidad": "ALCADIA MUNICIPIO DE LA CAPILLA",
+    "total_contratos": 15,
+    "valor_total": 627871428.79,
+    "valor_promedio": 41858095.25266667,
+    "sector": "Servicio Público"
   },
   {
     "nombre_entidad": "ESE CENTRO DE SALUD SAN BLAS DE TINJACA",
@@ -16520,6 +16520,13 @@
     "sector": "defensa"
   },
   {
+    "nombre_entidad": "IMDERE",
+    "total_contratos": 21,
+    "valor_total": 599634493.59,
+    "valor_promedio": 28554023.504285716,
+    "sector": "deportes"
+  },
+  {
     "nombre_entidad": "SANTIAGO DE CALI DISTRITO ESPECIAL - DEPARTAMENTO ADMINISTRATIVO DE GESTION JURIDICA PUBLICA",
     "total_contratos": 8,
     "valor_total": 599462988.0,
@@ -16641,16 +16648,9 @@
   {
     "nombre_entidad": "E.S.E CENTRO DE SALUD HERMANA GERTRUDIS",
     "total_contratos": 12,
-    "valor_total": 585217576.41,
-    "valor_promedio": 48768131.3675,
+    "valor_total": 585217576.4100001,
+    "valor_promedio": 48768131.36750001,
     "sector": "Salud y Protección Social"
-  },
-  {
-    "nombre_entidad": "IMDERE",
-    "total_contratos": 20,
-    "valor_total": 583784343.59,
-    "valor_promedio": 29189217.179500002,
-    "sector": "deportes"
   },
   {
     "nombre_entidad": "E.S.E HOSPITAL FRANCISCO VALDERRAMA DE TURBO",
@@ -17045,13 +17045,6 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "EMPRESA PUEBLORRIQUEÑA DE ACUEDUCTO, ALCANTARILLADO Y ASEO S.A E.S.P",
-    "total_contratos": 5,
-    "valor_total": 509360748.0,
-    "valor_promedio": 101872149.6,
-    "sector": "No aplica/No pertenece"
-  },
-  {
     "nombre_entidad": "EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN ROQUE PRADERA.",
     "total_contratos": 4,
     "valor_total": 508829536.0,
@@ -17073,6 +17066,13 @@
     "sector": "Ley de Justicia"
   },
   {
+    "nombre_entidad": "EMPRESA DE SERVICIOS PUBLICOS DE ACUEDUCTO; ALCANTARILLADO Y ASEO DEL MUNICIPIO DE APULO",
+    "total_contratos": 28,
+    "valor_total": 504435778.42,
+    "valor_promedio": 18015563.515,
+    "sector": "No aplica/No pertenece"
+  },
+  {
     "nombre_entidad": "IMDERCOR",
     "total_contratos": 19,
     "valor_total": 504035015.0,
@@ -17085,6 +17085,13 @@
     "valor_total": 497849974.0,
     "valor_promedio": 82974995.66666667,
     "sector": "Servicio Público"
+  },
+  {
+    "nombre_entidad": "ESM -CACOM-5",
+    "total_contratos": 5,
+    "valor_total": 496380000.0,
+    "valor_promedio": 99276000.0,
+    "sector": "defensa"
   },
   {
     "nombre_entidad": "MUNICIPIO DE PULI",
@@ -17110,8 +17117,8 @@
   {
     "nombre_entidad": "CONTRALORIA GENERAL DE LA REPUBLICA - CGR - GERENCIA DEPARTAMENTAL VALLE DEL CAUCA",
     "total_contratos": 22,
-    "valor_total": 487954134.91999996,
-    "valor_promedio": 22179733.405454542,
+    "valor_total": 487954134.92,
+    "valor_promedio": 22179733.405454546,
     "sector": "No aplica/No pertenece"
   },
   {
@@ -17120,13 +17127,6 @@
     "valor_total": 486464225.41,
     "valor_promedio": 162154741.80333334,
     "sector": "Salud y Protección Social"
-  },
-  {
-    "nombre_entidad": "ESM -CACOM-5",
-    "total_contratos": 4,
-    "valor_total": 486380000.0,
-    "valor_promedio": 121595000.0,
-    "sector": "defensa"
   },
   {
     "nombre_entidad": "EMPRESA MUNICIPAL DE SERVICIOS PUBLICOS DE VILLA DE LEYVA E.S.P.",
@@ -17204,6 +17204,13 @@
     "valor_total": 478780300.28999996,
     "valor_promedio": 34198592.87785714,
     "sector": "No aplica/No pertenece"
+  },
+  {
+    "nombre_entidad": "INSTITUTO MUNICIPAL PARA EL DEPORTE; LA RECREACIÓN; LA EDUCACIÓN Y LA EDUCACIÓN FÍSICA EXTRAESCOLAR",
+    "total_contratos": 19,
+    "valor_total": 478654768.0,
+    "valor_promedio": 25192356.210526317,
+    "sector": "deportes"
   },
   {
     "nombre_entidad": "CONCEJO MUNICIPAL DE SOLEDAD",
@@ -17297,13 +17304,6 @@
     "sector": "Salud y Protección Social"
   },
   {
-    "nombre_entidad": "EMPRESA DE SERVICIOS PUBLICOS DE ACUEDUCTO; ALCANTARILLADO Y ASEO DEL MUNICIPIO DE APULO",
-    "total_contratos": 27,
-    "valor_total": 463813255.0,
-    "valor_promedio": 17178268.703703705,
-    "sector": "No aplica/No pertenece"
-  },
-  {
     "nombre_entidad": "INSTITUCION EDUCATIVA INDIGENA DACHI DADA KERA",
     "total_contratos": 6,
     "valor_total": 463011664.0,
@@ -17383,8 +17383,8 @@
   {
     "nombre_entidad": "FONDO DE VIVIENDA DE INTERES SOCIAL Y REFORMA URBANA DE TIBASOSA - FOMVITI",
     "total_contratos": 11,
-    "valor_total": 453366016.84,
-    "valor_promedio": 41215092.44,
+    "valor_total": 453366016.84000003,
+    "valor_promedio": 41215092.440000005,
     "sector": "Vivienda, Ciudad y Territorio"
   },
   {
@@ -17414,13 +17414,6 @@
     "valor_total": 447147938.0,
     "valor_promedio": 149049312.66666666,
     "sector": "Servicio Público"
-  },
-  {
-    "nombre_entidad": "INSTITUTO MUNICIPAL PARA EL DEPORTE; LA RECREACIÓN; LA EDUCACIÓN Y LA EDUCACIÓN FÍSICA EXTRAESCOLAR",
-    "total_contratos": 18,
-    "valor_total": 446694768.0,
-    "valor_promedio": 24816376.0,
-    "sector": "deportes"
   },
   {
     "nombre_entidad": "EMPRESA SOCIAL DEL ESTADO CENTRO DE REHABILITACION INTEGRAL DE BOYACA",
@@ -17500,13 +17493,6 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "INSTITUTO MUNICIPAL DE DEPORTE Y  RECREACION DE JAMUNDI IMDERE",
-    "total_contratos": 7,
-    "valor_total": 433560466.01,
-    "valor_promedio": 61937209.43,
-    "sector": "deportes"
-  },
-  {
     "nombre_entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE CIENCIA TECNOLOGÍA E INNOVACIÓN DE TUNJA",
     "total_contratos": 13,
     "valor_total": 431952923.0,
@@ -17570,13 +17556,6 @@
     "sector": "Tecnologías de la Información y las Comunicaciones"
   },
   {
-    "nombre_entidad": "CARCEL DEL CIRCUITO JUDICIAL DE ANSERMA C",
-    "total_contratos": 36,
-    "valor_total": 422658394.0,
-    "valor_promedio": 11740510.944444444,
-    "sector": "Ley de Justicia"
-  },
-  {
     "nombre_entidad": "ALCALDIA MUNICIPIO DE UMBITA",
     "total_contratos": 5,
     "valor_total": 418213840.0,
@@ -17589,6 +17568,13 @@
     "valor_total": 417957852.34000003,
     "valor_promedio": 32150604.026153848,
     "sector": "Servicio Público"
+  },
+  {
+    "nombre_entidad": "INSTITUTO MUNICIPAL DE DEPORTE Y  RECREACION DE JAMUNDI IMDERE",
+    "total_contratos": 6,
+    "valor_total": 417710316.01,
+    "valor_promedio": 69618386.00166667,
+    "sector": "deportes"
   },
   {
     "nombre_entidad": "ESTABLECIMIENTO PENITENCIARIO DE MEDIANA SEGURIDAD Y CARCELARIO DE VELEZ",
@@ -18132,8 +18118,8 @@
   {
     "nombre_entidad": "INSTITUTO MUNICIPAL DE CULTURA JOAQUIN PIÑEROS CORPAS",
     "total_contratos": 19,
-    "valor_total": 355851601.96,
-    "valor_promedio": 18729031.68210526,
+    "valor_total": 355851601.96000004,
+    "valor_promedio": 18729031.682105266,
     "sector": "Cultura"
   },
   {
@@ -18256,13 +18242,6 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "INSTITUTO MUNICIPAL PARA EL TURISMO, LA CULTURA, LA RECREACIÓN Y EL DEPORTE DE VILLETA",
-    "total_contratos": 6,
-    "valor_total": 345799981.41999996,
-    "valor_promedio": 57633330.23666666,
-    "sector": "Servicio Público"
-  },
-  {
     "nombre_entidad": "MINISTERIO DE TRABAJO DIRECCION TERRITORIAL CAQUETA",
     "total_contratos": 6,
     "valor_total": 345747749.65,
@@ -18324,13 +18303,6 @@
     "valor_total": 339379596.0,
     "valor_promedio": 67875919.2,
     "sector": "defensa"
-  },
-  {
-    "nombre_entidad": "INSTITUTO DEPARTAMENTAL DE CULTURA, DEPORTE Y TURISMO DEL CAQUETA",
-    "total_contratos": 8,
-    "valor_total": 339300000.0,
-    "valor_promedio": 42412500.0,
-    "sector": "deportes"
   },
   {
     "nombre_entidad": "PERSONERIA MUNICIPAL DE TULUA",
@@ -18471,6 +18443,13 @@
     "valor_total": 328886976.78999996,
     "valor_promedio": 82221744.19749999,
     "sector": "Cultura"
+  },
+  {
+    "nombre_entidad": "CARCEL DEL CIRCUITO JUDICIAL DE ANSERMA C",
+    "total_contratos": 29,
+    "valor_total": 328821228.0,
+    "valor_promedio": 11338663.034482758,
+    "sector": "Ley de Justicia"
   },
   {
     "nombre_entidad": "MINISTERIO DEL TRABAJO DIRECCION TERRITORIAL DE RISARALDA",
@@ -19075,13 +19054,6 @@
     "sector": "deportes"
   },
   {
-    "nombre_entidad": "IEMP",
-    "total_contratos": 6,
-    "valor_total": 274655418.0,
-    "valor_promedio": 45775903.0,
-    "sector": "No aplica/No pertenece"
-  },
-  {
     "nombre_entidad": "E.S.E CENTRO DE SALUD SANTA LUCIA CUCAITA",
     "total_contratos": 1,
     "valor_total": 274169327.0,
@@ -19164,6 +19136,13 @@
     "valor_total": 268700000.0,
     "valor_promedio": 89566666.66666667,
     "sector": "Educación Nacional"
+  },
+  {
+    "nombre_entidad": "IEMP",
+    "total_contratos": 5,
+    "valor_total": 268492050.0,
+    "valor_promedio": 53698410.0,
+    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "INSTITUCION EDUCATIVA TECNICA MARTIN POMALA",
@@ -19348,6 +19327,13 @@
     "sector": "Educación Nacional"
   },
   {
+    "nombre_entidad": "INSTITUTO MUNICIPAL DE CULTURA; RECREACIÓN Y DEPORTE DE ITAGUI",
+    "total_contratos": 4,
+    "valor_total": 257731287.0,
+    "valor_promedio": 64432821.75,
+    "sector": "deportes"
+  },
+  {
     "nombre_entidad": "EPMSC HONDA",
     "total_contratos": 29,
     "valor_total": 257301397.0,
@@ -19374,6 +19360,13 @@
     "valor_total": 254919538.36,
     "valor_promedio": 84973179.45333333,
     "sector": "No aplica/No pertenece"
+  },
+  {
+    "nombre_entidad": "INSTITUTO DEPARTAMENTAL DE CULTURA, DEPORTE Y TURISMO DEL CAQUETA",
+    "total_contratos": 5,
+    "valor_total": 253500000.0,
+    "valor_promedio": 50700000.0,
+    "sector": "deportes"
   },
   {
     "nombre_entidad": "CONCEJO MUNICIPAL DE ACACIAS",
@@ -19450,6 +19443,13 @@
     "total_contratos": 19,
     "valor_total": 250449010.0,
     "valor_promedio": 13181526.842105264,
+    "sector": "Servicio Público"
+  },
+  {
+    "nombre_entidad": "INSTITUTO MUNICIPAL PARA EL TURISMO, LA CULTURA, LA RECREACIÓN Y EL DEPORTE DE VILLETA",
+    "total_contratos": 3,
+    "valor_total": 249799981.42,
+    "valor_promedio": 83266660.47333333,
     "sector": "Servicio Público"
   },
   {
@@ -19530,25 +19530,11 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "EMPRESA DE SERVICIOS PUBLICOS DE ACUEDUCTO, ALCANTARILLADO Y ASEO DEL MUNICIPIO DE APULO",
-    "total_contratos": 5,
-    "valor_total": 244616562.42000002,
-    "valor_promedio": 48923312.484000005,
-    "sector": "No aplica/No pertenece"
-  },
-  {
     "nombre_entidad": "EMPRESA SOCIAL DEL ESTADO GUSTAVO ROMERO HERNANDEZ",
     "total_contratos": 1,
     "valor_total": 244150000.0,
     "valor_promedio": 244150000.0,
     "sector": "Salud y Protección Social"
-  },
-  {
-    "nombre_entidad": "EMPRESA PUEBLORRIQUEÑA DE ACUEDUCTO; ALCANTARILLADO Y ASEO S.A E.S.P",
-    "total_contratos": 11,
-    "valor_total": 243596176.0,
-    "valor_promedio": 22145106.90909091,
-    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "ESAP TERRITORIAL SANTANDER",
@@ -19588,7 +19574,7 @@
   {
     "nombre_entidad": "PERSONERIA PASTO",
     "total_contratos": 27,
-    "valor_total": 237066144.67000002,
+    "valor_total": 237066144.67,
     "valor_promedio": 8780227.58037037,
     "sector": "Servicio Público"
   },
@@ -19598,6 +19584,13 @@
     "valor_total": 236350728.0,
     "valor_promedio": 118175364.0,
     "sector": "agricultura"
+  },
+  {
+    "nombre_entidad": "INSTITUTO DE ESTUDIOS DEL MINISTERIO PUBLICO.",
+    "total_contratos": 11,
+    "valor_total": 235394487.0,
+    "valor_promedio": 21399498.818181816,
+    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "INSTITUTO COLOMBIANO AGROPECUARIO - SECCIONAL SUCRE",
@@ -19649,6 +19642,13 @@
     "sector": "Educación Nacional"
   },
   {
+    "nombre_entidad": "INSTITUTO MUNICIPAL DE CULTURA, RECREACION Y DEPORTE DE ZIPAQUIRA",
+    "total_contratos": 2,
+    "valor_total": 231987644.0,
+    "valor_promedio": 115993822.0,
+    "sector": "deportes"
+  },
+  {
     "nombre_entidad": "INSTITUTO DE DEPORTES; EDUCACIÓN FÍSICA Y RECREACIÓN DEL CHOCÓ",
     "total_contratos": 3,
     "valor_total": 231797000.0,
@@ -19695,13 +19695,6 @@
     "total_contratos": 2,
     "valor_total": 229576628.0,
     "valor_promedio": 114788314.0,
-    "sector": "No aplica/No pertenece"
-  },
-  {
-    "nombre_entidad": "INSTITUTO DE ESTUDIOS DEL MINISTERIO PUBLICO.",
-    "total_contratos": 10,
-    "valor_total": 229231119.0,
-    "valor_promedio": 22923111.9,
     "sector": "No aplica/No pertenece"
   },
   {
@@ -19808,13 +19801,6 @@
     "valor_total": 220800000.0,
     "valor_promedio": 110400000.0,
     "sector": "No aplica/No pertenece"
-  },
-  {
-    "nombre_entidad": "INSTITUTO PARA EL FOMENTO DEL DEPORTE, LA RECREACION, EL APROVECHAMIENTO DEL TIEMPO LIBRE Y LA EDUCACION FISICA DE BARRANCABERMEJA",
-    "total_contratos": 15,
-    "valor_total": 220499903.0,
-    "valor_promedio": 14699993.533333333,
-    "sector": "Servicio Público"
   },
   {
     "nombre_entidad": "Contraloría Municipal de Pereira",
@@ -19950,13 +19936,6 @@
     "sector": "Vivienda, Ciudad y Territorio"
   },
   {
-    "nombre_entidad": "INSTITUTO MUNICIPAL DE CULTURA; RECREACIÓN Y DEPORTE DE ITAGUI",
-    "total_contratos": 3,
-    "valor_total": 206384287.0,
-    "valor_promedio": 68794762.33333333,
-    "sector": "deportes"
-  },
-  {
     "nombre_entidad": "INSTITUCION EDUCATIVA DEPARTAMENTAL FRANCISCO JOSE DE CALDAS",
     "total_contratos": 24,
     "valor_total": 206299312.0,
@@ -20011,6 +19990,13 @@
     "valor_total": 204199330.0,
     "valor_promedio": 68066443.33333333,
     "sector": "Educación Nacional"
+  },
+  {
+    "nombre_entidad": "EMPRESA DE SERVICIOS PUBLICOS DE ACUEDUCTO, ALCANTARILLADO Y ASEO DEL MUNICIPIO DE APULO",
+    "total_contratos": 4,
+    "valor_total": 203994039.0,
+    "valor_promedio": 50998509.75,
+    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "ASOCIACION DE MUNICIPIOS DEL CATATUMBO PROVINCIA DE OCAÑA Y SUR DEL CESAR",
@@ -20083,17 +20069,17 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "EMPRESAS PUBLICAS DE ABEJORRAL E.S.P",
-    "total_contratos": 1,
-    "valor_total": 200000000.0,
-    "valor_promedio": 200000000.0,
-    "sector": "Servicio Público"
-  },
-  {
     "nombre_entidad": "ALCALDIA MUNICIPAL DE ROVIRA",
     "total_contratos": 2,
     "valor_total": 200000000.0,
     "valor_promedio": 100000000.0,
+    "sector": "Servicio Público"
+  },
+  {
+    "nombre_entidad": "EMPRESAS PUBLICAS DE ABEJORRAL E.S.P",
+    "total_contratos": 1,
+    "valor_total": 200000000.0,
+    "valor_promedio": 200000000.0,
     "sector": "Servicio Público"
   },
   {
@@ -20671,6 +20657,13 @@
     "sector": "Educación Nacional"
   },
   {
+    "nombre_entidad": "INSTITUTO PARA EL FOMENTO DEL DEPORTE, LA RECREACION, EL APROVECHAMIENTO DEL TIEMPO LIBRE Y LA EDUCACION FISICA DE BARRANCABERMEJA",
+    "total_contratos": 13,
+    "valor_total": 162499903.0,
+    "valor_promedio": 12499992.538461538,
+    "sector": "Servicio Público"
+  },
+  {
     "nombre_entidad": "INSTITUTO TECNICO EMPRESARIAL EL YOPAL",
     "total_contratos": 3,
     "valor_total": 161558709.46,
@@ -20729,8 +20722,8 @@
   {
     "nombre_entidad": "INSTITUCION EDUCATIVA LA ARMONIA",
     "total_contratos": 8,
-    "valor_total": 158291985.57999998,
-    "valor_promedio": 19786498.197499998,
+    "valor_total": 158291985.58,
+    "valor_promedio": 19786498.1975,
     "sector": "Educación Nacional"
   },
   {
@@ -21324,8 +21317,8 @@
   {
     "nombre_entidad": "INSTITUCION EDUCATIVA NORMAL SUPERIOR FABIO LOZANO TORRIJOS",
     "total_contratos": 9,
-    "valor_total": 125008082.14999999,
-    "valor_promedio": 13889786.905555554,
+    "valor_total": 125008082.15,
+    "valor_promedio": 13889786.905555556,
     "sector": "Educación Nacional"
   },
   {
@@ -21427,6 +21420,13 @@
     "sector": "Trabajo"
   },
   {
+    "nombre_entidad": "BUGA ABASTOS DE GUADALAJARA DE BUGA",
+    "total_contratos": 7,
+    "valor_total": 118740637.0,
+    "valor_promedio": 16962948.14285714,
+    "sector": "No aplica/No pertenece"
+  },
+  {
     "nombre_entidad": "INSTITUCION EDUCATIVA FONTIDUEÑO JAIME ARANGO ROJAS",
     "total_contratos": 1,
     "valor_total": 118254812.0,
@@ -21501,13 +21501,6 @@
     "total_contratos": 5,
     "valor_total": 116194000.0,
     "valor_promedio": 23238800.0,
-    "sector": "No aplica/No pertenece"
-  },
-  {
-    "nombre_entidad": "BUGA ABASTOS DE GUADALAJARA DE BUGA",
-    "total_contratos": 6,
-    "valor_total": 116037951.0,
-    "valor_promedio": 19339658.5,
     "sector": "No aplica/No pertenece"
   },
   {
@@ -21641,6 +21634,13 @@
     "total_contratos": 2,
     "valor_total": 111626645.61,
     "valor_promedio": 55813322.805,
+    "sector": "No aplica/No pertenece"
+  },
+  {
+    "nombre_entidad": "EMPRESA PUEBLORRIQUEÑA DE ACUEDUCTO, ALCANTARILLADO Y ASEO S.A E.S.P",
+    "total_contratos": 4,
+    "valor_total": 111474250.0,
+    "valor_promedio": 27868562.5,
     "sector": "No aplica/No pertenece"
   },
   {
@@ -22253,13 +22253,6 @@
     "sector": "Ley de Justicia"
   },
   {
-    "nombre_entidad": "INSTITUTO DE LA JUVENTUD, EL DEPORTE, LA RECREACION, EL APROVECHAMIENTO DEL TIEMPO LIBRE Y LA EDUCACION EXTRAESCOLAR DEL MUNICIPIO DE TUNJA",
-    "total_contratos": 8,
-    "valor_total": 91561970.0,
-    "valor_promedio": 11445246.25,
-    "sector": "deportes"
-  },
-  {
     "nombre_entidad": "INSTITUCIÓN EDUCATIVA CHON KAY",
     "total_contratos": 3,
     "valor_total": 91319886.0,
@@ -22570,8 +22563,8 @@
   {
     "nombre_entidad": "IET FELIX TIBERIO GUZMAN",
     "total_contratos": 6,
-    "valor_total": 83004107.99000001,
-    "valor_promedio": 13834017.998333335,
+    "valor_total": 83004107.99,
+    "valor_promedio": 13834017.998333333,
     "sector": "Educación Nacional"
   },
   {
@@ -23149,6 +23142,13 @@
     "sector": "Educación Nacional"
   },
   {
+    "nombre_entidad": "GIRON S.A.S. ESP",
+    "total_contratos": 4,
+    "valor_total": 70000000.0,
+    "valor_promedio": 17500000.0,
+    "sector": "No aplica/No pertenece"
+  },
+  {
     "nombre_entidad": "ALCALDIA MUNICIPAL DE SAMANIEGO",
     "total_contratos": 1,
     "valor_total": 70000000.0,
@@ -23161,13 +23161,6 @@
     "valor_total": 70000000.0,
     "valor_promedio": 70000000.0,
     "sector": "Servicio Público"
-  },
-  {
-    "nombre_entidad": "GIRON S.A.S. ESP",
-    "total_contratos": 4,
-    "valor_total": 70000000.0,
-    "valor_promedio": 17500000.0,
-    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "COLEGIO CENTRO DE COMERCIO",
@@ -23196,13 +23189,6 @@
     "valor_total": 69218995.0,
     "valor_promedio": 34609497.5,
     "sector": "Educación Nacional"
-  },
-  {
-    "nombre_entidad": "INSTITUTO MUNICIPAL DE CULTURA, RECREACIÓN Y DEPORTE DE ITAGUI",
-    "total_contratos": 2,
-    "valor_total": 69169000.0,
-    "valor_promedio": 34584500.0,
-    "sector": "deportes"
   },
   {
     "nombre_entidad": "ALCALDIA MUNICIPAL DE GAMBITA",
@@ -23310,18 +23296,18 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "Aseo de la Merced S.A.S E.S P+",
-    "total_contratos": 6,
-    "valor_total": 66000000.0,
-    "valor_promedio": 11000000.0,
-    "sector": "Vivienda, Ciudad y Territorio"
-  },
-  {
     "nombre_entidad": "INSTITUCION EDUCATIVA BAJO SINAI.",
     "total_contratos": 1,
     "valor_total": 66000000.0,
     "valor_promedio": 66000000.0,
     "sector": "Educación Nacional"
+  },
+  {
+    "nombre_entidad": "Aseo de la Merced S.A.S E.S P+",
+    "total_contratos": 6,
+    "valor_total": 66000000.0,
+    "valor_promedio": 11000000.0,
+    "sector": "Vivienda, Ciudad y Territorio"
   },
   {
     "nombre_entidad": "ESAP TERRITORIAL NARIÑO ALTO PUTUMAYO",
@@ -23385,6 +23371,13 @@
     "valor_total": 64319500.0,
     "valor_promedio": 64319500.0,
     "sector": "Educación Nacional"
+  },
+  {
+    "nombre_entidad": "INSTITUTO DE LA JUVENTUD, EL DEPORTE, LA RECREACION, EL APROVECHAMIENTO DEL TIEMPO LIBRE Y LA EDUCACION EXTRAESCOLAR DEL MUNICIPIO DE TUNJA",
+    "total_contratos": 6,
+    "valor_total": 64173470.0,
+    "valor_promedio": 10695578.333333334,
+    "sector": "deportes"
   },
   {
     "nombre_entidad": "INSTITUCION EDUCATIVA LORENZA VILLEGAS DE SANTOS",
@@ -23884,13 +23877,6 @@
     "sector": "Educación Nacional"
   },
   {
-    "nombre_entidad": "INSTITUTO MUNICIPAL PARA EL DEPORTE, LA RECREACIÓN, LA EDUCACIÓN Y LA EDUCACIÓN FÍSICA EXTRAESCOLAR",
-    "total_contratos": 2,
-    "valor_total": 53204230.0,
-    "valor_promedio": 26602115.0,
-    "sector": "deportes"
-  },
-  {
     "nombre_entidad": "CONCEJO MUNICIPAL DE TURBO22",
     "total_contratos": 1,
     "valor_total": 53178000.0,
@@ -24171,18 +24157,18 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "INSTITUTO DE TRANSITO Y TRANSPORTE DE CHARALA.",
-    "total_contratos": 1,
-    "valor_total": 49000000.0,
-    "valor_promedio": 49000000.0,
-    "sector": "No aplica/No pertenece"
-  },
-  {
     "nombre_entidad": "COLEGIO MAGDALENA ORTEGA DE NARIÑO IED",
     "total_contratos": 1,
     "valor_total": 49000000.0,
     "valor_promedio": 49000000.0,
     "sector": "Educación Nacional"
+  },
+  {
+    "nombre_entidad": "INSTITUTO DE TRANSITO Y TRANSPORTE DE CHARALA.",
+    "total_contratos": 1,
+    "valor_total": 49000000.0,
+    "valor_promedio": 49000000.0,
+    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "INSTITUCION EDUCATIVA DISTRITALJORGE ELIECER GAITAN-BOGOTÁ D.C",
@@ -24899,13 +24885,6 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "INSTITUTO DESCENTRALIZADO BUGA ABASTOS",
-    "total_contratos": 2,
-    "valor_total": 37800826.0,
-    "valor_promedio": 18900413.0,
-    "sector": "No aplica/No pertenece"
-  },
-  {
     "nombre_entidad": "INSTITUCION EDUCATIVA GRAN COLOMBIA",
     "total_contratos": 1,
     "valor_total": 37751771.0,
@@ -25086,6 +25065,13 @@
     "valor_total": 35133466.82,
     "valor_promedio": 8783366.705,
     "sector": "Educación Nacional"
+  },
+  {
+    "nombre_entidad": "INSTITUTO DESCENTRALIZADO BUGA ABASTOS",
+    "total_contratos": 1,
+    "valor_total": 35098140.0,
+    "valor_promedio": 35098140.0,
+    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "CONCEJO MUNICIPAL EL PEÑOL",
@@ -25459,13 +25445,6 @@
     "sector": "Salud y Protección Social"
   },
   {
-    "nombre_entidad": "INSTITUCION EDUCATIVA TECNICA COMERCIAL SAGRADO CORAZON DE JESUS",
-    "total_contratos": 1,
-    "valor_total": 30000000.0,
-    "valor_promedio": 30000000.0,
-    "sector": "Educación Nacional"
-  },
-  {
     "nombre_entidad": "Institución Educativa Agropecuaria Miguel Ángel Rangel",
     "total_contratos": 1,
     "valor_total": 30000000.0,
@@ -25473,14 +25452,14 @@
     "sector": "Educación Nacional"
   },
   {
-    "nombre_entidad": "MUNICIPIO DE CACHIPAY",
-    "total_contratos": 2,
+    "nombre_entidad": "INSTITUCION EDUCATIVA  TECNICA JESUS DEL GRAN PODER",
+    "total_contratos": 1,
     "valor_total": 30000000.0,
-    "valor_promedio": 15000000.0,
-    "sector": "Servicio Público"
+    "valor_promedio": 30000000.0,
+    "sector": "Educación Nacional"
   },
   {
-    "nombre_entidad": "INSTITUCION EDUCATIVA  TECNICA JESUS DEL GRAN PODER",
+    "nombre_entidad": "INSTITUCION EDUCATIVA TECNICA COMERCIAL SAGRADO CORAZON DE JESUS",
     "total_contratos": 1,
     "valor_total": 30000000.0,
     "valor_promedio": 30000000.0,
@@ -25492,6 +25471,13 @@
     "valor_total": 30000000.0,
     "valor_promedio": 30000000.0,
     "sector": "No aplica/No pertenece"
+  },
+  {
+    "nombre_entidad": "MUNICIPIO DE CACHIPAY",
+    "total_contratos": 2,
+    "valor_total": 30000000.0,
+    "valor_promedio": 15000000.0,
+    "sector": "Servicio Público"
   },
   {
     "nombre_entidad": "CONCEJO MUNICIPAL DE TUTA",
@@ -25655,14 +25641,14 @@
     "sector": "Salud y Protección Social"
   },
   {
-    "nombre_entidad": "INSTITUCION EDUCATIVA EVA TULIA QUINTERO DE TORO",
+    "nombre_entidad": "institución Educativa Presbitero Luis Rodolfo Gomez Ramirez",
     "total_contratos": 1,
     "valor_total": 28470000.0,
     "valor_promedio": 28470000.0,
     "sector": "Educación Nacional"
   },
   {
-    "nombre_entidad": "institución Educativa Presbitero Luis Rodolfo Gomez Ramirez",
+    "nombre_entidad": "INSTITUCION EDUCATIVA EVA TULIA QUINTERO DE TORO",
     "total_contratos": 1,
     "valor_total": 28470000.0,
     "valor_promedio": 28470000.0,
@@ -25704,18 +25690,18 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "MUNICIPIO DE COVEÑAS",
-    "total_contratos": 2,
-    "valor_total": 28000000.0,
-    "valor_promedio": 14000000.0,
-    "sector": "Servicio Público"
-  },
-  {
     "nombre_entidad": "Concejo municipal de el litoral del San Juan",
     "total_contratos": 1,
     "valor_total": 28000000.0,
     "valor_promedio": 28000000.0,
     "sector": "No aplica/No pertenece"
+  },
+  {
+    "nombre_entidad": "MUNICIPIO DE COVEÑAS",
+    "total_contratos": 2,
+    "valor_total": 28000000.0,
+    "valor_promedio": 14000000.0,
+    "sector": "Servicio Público"
   },
   {
     "nombre_entidad": "INSTITUCIÓN EDUCATIVA MARISCAL SUCRE",
@@ -25858,7 +25844,7 @@
     "sector": "Información Estadística"
   },
   {
-    "nombre_entidad": "CAMARA DE COMERCIO DE SAN ANDRES, PROVIDENCIA Y SANTA CATALINA",
+    "nombre_entidad": "CAMARA DE COMERCIO DE SAN ANDRES; PROVIDENCIA Y SANTA CATALINA",
     "total_contratos": 1,
     "valor_total": 26653300.0,
     "valor_promedio": 26653300.0,
@@ -26110,18 +26096,18 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "INSTITUCION EDUCATIVA TECNICA AGRICOLA ANTONIO NARIÑO",
-    "total_contratos": 1,
-    "valor_total": 24000000.0,
-    "valor_promedio": 24000000.0,
-    "sector": "Educación Nacional"
-  },
-  {
     "nombre_entidad": "CONCEJO MUNICIPAL DE CONCEPCIÓN SANTANDER",
     "total_contratos": 1,
     "valor_total": 24000000.0,
     "valor_promedio": 24000000.0,
     "sector": "No aplica/No pertenece"
+  },
+  {
+    "nombre_entidad": "INSTITUCION EDUCATIVA TECNICA AGRICOLA ANTONIO NARIÑO",
+    "total_contratos": 1,
+    "valor_total": 24000000.0,
+    "valor_promedio": 24000000.0,
+    "sector": "Educación Nacional"
   },
   {
     "nombre_entidad": "INSTITUCION EDUCATIVA TECNICA NUESTRA SEÑORA DE LAS MERCEDES+",
@@ -26418,6 +26404,13 @@
     "sector": "Educación Nacional"
   },
   {
+    "nombre_entidad": "INSTITUTO MUNICIPAL PARA EL DEPORTE, LA RECREACIÓN, LA EDUCACIÓN Y LA EDUCACIÓN FÍSICA EXTRAESCOLAR",
+    "total_contratos": 1,
+    "valor_total": 21244230.0,
+    "valor_promedio": 21244230.0,
+    "sector": "deportes"
+  },
+  {
     "nombre_entidad": "EMPRESA DE SERVICIOS DE GUALIVA EMSERGUALIVA S.A.S.E.S.P",
     "total_contratos": 1,
     "valor_total": 21000000.0,
@@ -26579,18 +26572,18 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "CENTRO EDUCATIVO RURAL MADRESECA",
-    "total_contratos": 1,
-    "valor_total": 19000000.0,
-    "valor_promedio": 19000000.0,
-    "sector": "Educación Nacional"
-  },
-  {
     "nombre_entidad": "PERSONERIA DE TÁMESIS-ANTIOQUIA",
     "total_contratos": 1,
     "valor_total": 19000000.0,
     "valor_promedio": 19000000.0,
     "sector": "Ley de Justicia"
+  },
+  {
+    "nombre_entidad": "CENTRO EDUCATIVO RURAL MADRESECA",
+    "total_contratos": 1,
+    "valor_total": 19000000.0,
+    "valor_promedio": 19000000.0,
+    "sector": "Educación Nacional"
   },
   {
     "nombre_entidad": "CONCEJO DE PACHO",
@@ -26710,6 +26703,13 @@
     "valor_total": 17824000.0,
     "valor_promedio": 17824000.0,
     "sector": "No aplica/No pertenece"
+  },
+  {
+    "nombre_entidad": "INSTITUTO MUNICIPAL DE CULTURA, RECREACIÓN Y DEPORTE DE ITAGUI",
+    "total_contratos": 1,
+    "valor_total": 17822000.0,
+    "valor_promedio": 17822000.0,
+    "sector": "deportes"
   },
   {
     "nombre_entidad": "CONCEJO MUNICIPAL DE RIOBLANCO",
@@ -26901,18 +26901,18 @@
     "sector": "Educación Nacional"
   },
   {
-    "nombre_entidad": "CONCEJO MUNICIPIO DE GUADUAS",
-    "total_contratos": 1,
-    "valor_total": 16000000.0,
-    "valor_promedio": 16000000.0,
-    "sector": "Servicio Público"
-  },
-  {
     "nombre_entidad": "EMPRESA SOCIAL DEL ESTADO CENTRO MATERNO INFANTIL DE SABANALARGA CEMINSA",
     "total_contratos": 1,
     "valor_total": 16000000.0,
     "valor_promedio": 16000000.0,
     "sector": "Salud y Protección Social"
+  },
+  {
+    "nombre_entidad": "CONCEJO MUNICIPIO DE GUADUAS",
+    "total_contratos": 1,
+    "valor_total": 16000000.0,
+    "valor_promedio": 16000000.0,
+    "sector": "Servicio Público"
   },
   {
     "nombre_entidad": "Personería Municipal de Anapoima",
@@ -27062,13 +27062,6 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "CONCEJO MUNICIPAL DE PLATO MAGDALENA",
-    "total_contratos": 1,
-    "valor_total": 15000000.0,
-    "valor_promedio": 15000000.0,
-    "sector": "Servicio Público"
-  },
-  {
     "nombre_entidad": "CONCEJO MUNICIPAL DE GUATAPÉ",
     "total_contratos": 1,
     "valor_total": 15000000.0,
@@ -27081,6 +27074,13 @@
     "valor_total": 15000000.0,
     "valor_promedio": 15000000.0,
     "sector": "No aplica/No pertenece"
+  },
+  {
+    "nombre_entidad": "CONCEJO MUNICIPAL DE PLATO MAGDALENA",
+    "total_contratos": 1,
+    "valor_total": 15000000.0,
+    "valor_promedio": 15000000.0,
+    "sector": "Servicio Público"
   },
   {
     "nombre_entidad": "CONCEJO MUNICIPAL CURITI",
@@ -27174,18 +27174,18 @@
     "sector": "Salud y Protección Social"
   },
   {
-    "nombre_entidad": "Concejo Municipal de Arauca",
+    "nombre_entidad": "PERSONERIA EL DONCELLO",
     "total_contratos": 1,
     "valor_total": 14000000.0,
     "valor_promedio": 14000000.0,
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "PERSONERIA EL DONCELLO",
+    "nombre_entidad": "CONCEJO MUNICIPAL DE PUERTO BERRÍO EN ANTIOQUIA",
     "total_contratos": 1,
     "valor_total": 14000000.0,
     "valor_promedio": 14000000.0,
-    "sector": "Servicio Público"
+    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "CONCEJO MUNICIPAL DE SILVANIA",
@@ -27202,11 +27202,11 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "CONCEJO MUNICIPAL DE PUERTO BERRÍO EN ANTIOQUIA",
+    "nombre_entidad": "Concejo Municipal de Arauca",
     "total_contratos": 1,
     "valor_total": 14000000.0,
     "valor_promedio": 14000000.0,
-    "sector": "No aplica/No pertenece"
+    "sector": "Servicio Público"
   },
   {
     "nombre_entidad": "COLEGIO UNIVERSITARIO",
@@ -27727,6 +27727,13 @@
     "sector": "No aplica/No pertenece"
   },
   {
+    "nombre_entidad": "INSTITUCION EDUCATIVA SAN SEBASTIAN",
+    "total_contratos": 1,
+    "valor_total": 10000000.0,
+    "valor_promedio": 10000000.0,
+    "sector": "Educación Nacional"
+  },
+  {
     "nombre_entidad": "ALCALDIA MUNICIPAL DE BELTRAN",
     "total_contratos": 1,
     "valor_total": 10000000.0,
@@ -27734,25 +27741,11 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "ESM COMANDO AEREO DE COMBATE N°5",
-    "total_contratos": 1,
-    "valor_total": 10000000.0,
-    "valor_promedio": 10000000.0,
-    "sector": "defensa"
-  },
-  {
     "nombre_entidad": "PERSONERIA MUNICIPAL DE INIRIDA",
     "total_contratos": 1,
     "valor_total": 10000000.0,
     "valor_promedio": 10000000.0,
     "sector": "No aplica/No pertenece"
-  },
-  {
-    "nombre_entidad": "INSTITUCION EDUCATIVA SAN SEBASTIAN",
-    "total_contratos": 1,
-    "valor_total": 10000000.0,
-    "valor_promedio": 10000000.0,
-    "sector": "Educación Nacional"
   },
   {
     "nombre_entidad": "ESE HOSPITAL LUIS CARLOS GALÁN SARMIENTO- CHARALA",
@@ -27977,13 +27970,6 @@
     "valor_total": 8578474.0,
     "valor_promedio": 4289237.0,
     "sector": "Servicio Público"
-  },
-  {
-    "nombre_entidad": "IUOC",
-    "total_contratos": 2,
-    "valor_total": 8552191.9,
-    "valor_promedio": 4276095.95,
-    "sector": "Educación Nacional"
   },
   {
     "nombre_entidad": "CONCEJO MUNICIPAL DE APULO",
@@ -28539,6 +28525,13 @@
     "sector": "No aplica/No pertenece"
   },
   {
+    "nombre_entidad": "INSTITUTO COLOMBIANO AGROPECUARIO (ICA) - SECCIONAL SAN ANDRES",
+    "total_contratos": 1,
+    "valor_total": 5000000.0,
+    "valor_promedio": 5000000.0,
+    "sector": "agricultura"
+  },
+  {
     "nombre_entidad": "INSTITUCION EDUCATIVA PALESTINA",
     "total_contratos": 1,
     "valor_total": 5000000.0,
@@ -28551,13 +28544,6 @@
     "valor_total": 5000000.0,
     "valor_promedio": 5000000.0,
     "sector": "Servicio Público"
-  },
-  {
-    "nombre_entidad": "INSTITUTO COLOMBIANO AGROPECUARIO (ICA) - SECCIONAL SAN ANDRES",
-    "total_contratos": 1,
-    "valor_total": 5000000.0,
-    "valor_promedio": 5000000.0,
-    "sector": "agricultura"
   },
   {
     "nombre_entidad": "ETNOEDUCATIVA KUE-DSI J",
@@ -28721,14 +28707,14 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "INSTITUCION EDUCATIVA INSTITUTO AGRICOLA - EL COPEY",
+    "nombre_entidad": "INSTITUCION ETNOEDUCATIVA RURAL GUAMACHITO",
     "total_contratos": 1,
     "valor_total": 4000000.0,
     "valor_promedio": 4000000.0,
     "sector": "Educación Nacional"
   },
   {
-    "nombre_entidad": "INSTITUCION ETNOEDUCATIVA RURAL GUAMACHITO",
+    "nombre_entidad": "INSTITUCION EDUCATIVA INSTITUTO AGRICOLA - EL COPEY",
     "total_contratos": 1,
     "valor_total": 4000000.0,
     "valor_promedio": 4000000.0,
@@ -28910,14 +28896,14 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "INSTITUCION EDUCATIVA GUSTAVO VILLA DIAZ",
+    "nombre_entidad": "INSTITUCION EDUCATIVA TECNICA MICROEMPRESARIAL DE SOLEDAD",
     "total_contratos": 1,
     "valor_total": 3000000.0,
     "valor_promedio": 3000000.0,
     "sector": "Educación Nacional"
   },
   {
-    "nombre_entidad": "INSTITUCION EDUCATIVA TECNICA MICROEMPRESARIAL DE SOLEDAD",
+    "nombre_entidad": "INSTITUCION EDUCATIVA GUSTAVO VILLA DIAZ",
     "total_contratos": 1,
     "valor_total": 3000000.0,
     "valor_promedio": 3000000.0,
@@ -29057,18 +29043,18 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "CONCEJO MUNICIPAL DE SALAMINA",
-    "total_contratos": 1,
-    "valor_total": 2500000.0,
-    "valor_promedio": 2500000.0,
-    "sector": "Servicio Público"
-  },
-  {
     "nombre_entidad": "CONCEJO MUNICIPAL DE GUASCA",
     "total_contratos": 1,
     "valor_total": 2500000.0,
     "valor_promedio": 2500000.0,
     "sector": "No aplica/No pertenece"
+  },
+  {
+    "nombre_entidad": "CONCEJO MUNICIPAL DE SALAMINA",
+    "total_contratos": 1,
+    "valor_total": 2500000.0,
+    "valor_promedio": 2500000.0,
+    "sector": "Servicio Público"
   },
   {
     "nombre_entidad": "INSTITUCION EDUCATIVA GUATAVITA TUA",
@@ -29169,20 +29155,6 @@
     "sector": "Educación Nacional"
   },
   {
-    "nombre_entidad": "CONCEJO MUNICIPAL DE FUNDACIÓN",
-    "total_contratos": 1,
-    "valor_total": 2000000.0,
-    "valor_promedio": 2000000.0,
-    "sector": "No aplica/No pertenece"
-  },
-  {
-    "nombre_entidad": "CONCEJO MUNICIPAL DE MARSELLA",
-    "total_contratos": 1,
-    "valor_total": 2000000.0,
-    "valor_promedio": 2000000.0,
-    "sector": "Servicio Público"
-  },
-  {
     "nombre_entidad": "CONSEJO MUNICIPAL DE TUCHIN",
     "total_contratos": 1,
     "valor_total": 2000000.0,
@@ -29195,6 +29167,20 @@
     "valor_total": 2000000.0,
     "valor_promedio": 2000000.0,
     "sector": "Educación Nacional"
+  },
+  {
+    "nombre_entidad": "CONCEJO MUNICIPAL DE MARSELLA",
+    "total_contratos": 1,
+    "valor_total": 2000000.0,
+    "valor_promedio": 2000000.0,
+    "sector": "Servicio Público"
+  },
+  {
+    "nombre_entidad": "CONCEJO MUNICIPAL DE FUNDACIÓN",
+    "total_contratos": 1,
+    "valor_total": 2000000.0,
+    "valor_promedio": 2000000.0,
+    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "FONDO MUNICIPAL DE VIVIENDA DE INTERÉS SOCIAL Y REFORMA URBANA DE PUERTO TEJADA**",
@@ -29232,17 +29218,17 @@
     "sector": "Ley de Justicia"
   },
   {
-    "nombre_entidad": "PERSONERIA MUNICIPAL DE SAN PELAYO",
-    "total_contratos": 2,
-    "valor_total": 1904000.0,
-    "valor_promedio": 952000.0,
-    "sector": "No aplica/No pertenece"
-  },
-  {
     "nombre_entidad": "FONDO DE BIENESTAR SOCIAL DE EMPLEADOS Y LA ESCUELA DE CAPACITACION DE ALTOS ESTUDIOS FISCALES",
     "total_contratos": 1,
     "valor_total": 1904000.0,
     "valor_promedio": 1904000.0,
+    "sector": "No aplica/No pertenece"
+  },
+  {
+    "nombre_entidad": "PERSONERIA MUNICIPAL DE SAN PELAYO",
+    "total_contratos": 2,
+    "valor_total": 1904000.0,
+    "valor_promedio": 952000.0,
     "sector": "No aplica/No pertenece"
   },
   {
@@ -29323,14 +29309,14 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "PERSONERIA MUNICIPAL DE SAN MARTIN",
+    "nombre_entidad": "PERSONERIA MUNICIPAL PINCHOTE",
     "total_contratos": 1,
     "valor_total": 1500000.0,
     "valor_promedio": 1500000.0,
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "PERSONERIA MUNICIPAL PINCHOTE",
+    "nombre_entidad": "PERSONERIA MUNICIPAL DE SAN MARTIN",
     "total_contratos": 1,
     "valor_total": 1500000.0,
     "valor_promedio": 1500000.0,
@@ -29463,11 +29449,11 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "INSTITUTO DE DESARROLLO ECONÓMICO DEL SUR",
-    "total_contratos": 2,
+    "nombre_entidad": "PERSONERIA MUNICIPAL DE MANI",
+    "total_contratos": 1,
     "valor_total": 1000000.0,
-    "valor_promedio": 500000.0,
-    "sector": "Vivienda, Ciudad y Territorio"
+    "valor_promedio": 1000000.0,
+    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "Consejo Nacional Profesional de Economía",
@@ -29477,18 +29463,18 @@
     "sector": "Educación Nacional"
   },
   {
+    "nombre_entidad": "INSTITUTO DE DESARROLLO ECONÓMICO DEL SUR",
+    "total_contratos": 2,
+    "valor_total": 1000000.0,
+    "valor_promedio": 500000.0,
+    "sector": "Vivienda, Ciudad y Territorio"
+  },
+  {
     "nombre_entidad": "CONCEJO MUNICIPAL DE LURUACO",
     "total_contratos": 1,
     "valor_total": 1000000.0,
     "valor_promedio": 1000000.0,
     "sector": "Servicio Público"
-  },
-  {
-    "nombre_entidad": "PERSONERIA MUNICIPAL DE MANI",
-    "total_contratos": 1,
-    "valor_total": 1000000.0,
-    "valor_promedio": 1000000.0,
-    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "PERSONERIA MUNICIPAL DE CORRALES",
@@ -29631,13 +29617,6 @@
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "CONCEJO MUNICIPAL DE LOS ANDES NARIÑO",
-    "total_contratos": 1,
-    "valor_total": 202300.0,
-    "valor_promedio": 202300.0,
-    "sector": "No aplica/No pertenece"
-  },
-  {
     "nombre_entidad": "CONCEJO MUNICIPAL POLICARPA",
     "total_contratos": 1,
     "valor_total": 202300.0,
@@ -29646,6 +29625,13 @@
   },
   {
     "nombre_entidad": "CONCEJO MUNICIPAL DE LA LLANADA",
+    "total_contratos": 1,
+    "valor_total": 202300.0,
+    "valor_promedio": 202300.0,
+    "sector": "No aplica/No pertenece"
+  },
+  {
+    "nombre_entidad": "CONCEJO MUNICIPAL DE LOS ANDES NARIÑO",
     "total_contratos": 1,
     "valor_total": 202300.0,
     "valor_promedio": 202300.0,
@@ -29666,13 +29652,6 @@
     "sector": "Salud y Protección Social"
   },
   {
-    "nombre_entidad": "INSTITUCIÓN EDUCATIVA ALTO CITACÁ",
-    "total_contratos": 1,
-    "valor_total": 0.0,
-    "valor_promedio": 0.0,
-    "sector": "Educación Nacional"
-  },
-  {
     "nombre_entidad": "ALCALDIA MUNICIPAL DE ARAUQUITA",
     "total_contratos": 1,
     "valor_total": 0.0,
@@ -29680,60 +29659,25 @@
     "sector": "Servicio Público"
   },
   {
-    "nombre_entidad": "INSTITUCION EDUCATIVA TIERRA SECA DE FORTUL",
-    "total_contratos": 1,
-    "valor_total": 0.0,
-    "valor_promedio": 0.0,
-    "sector": "Educación Nacional"
-  },
-  {
-    "nombre_entidad": "ALCALDIA DE PUERTO LEGUÍZAMO++",
-    "total_contratos": 1,
+    "nombre_entidad": "GOBERNACIÓN DE CUNDINAMARCA - DESPACHO DEL GOBERNADOR",
+    "total_contratos": 3,
     "valor_total": 0.0,
     "valor_promedio": 0.0,
     "sector": "No aplica/No pertenece"
   },
   {
-    "nombre_entidad": "INSTITUCION EDUCATVA ANTONIO NARIÑO / SARAVENA",
+    "nombre_entidad": "ELECTRIFICADORA DE SANTANDER SA ESP",
     "total_contratos": 1,
     "valor_total": 0.0,
     "valor_promedio": 0.0,
-    "sector": "Educación Nacional"
+    "sector": "Minas y Energía"
   },
   {
-    "nombre_entidad": "AGENCIA NACIONAL DE INFRAESTRUCTURA - ANI",
+    "nombre_entidad": "EMPRESA DE ACUEDUCTO Y ALCANTARILLADO DE PEREIRA S.A.S. E.S.P.",
     "total_contratos": 1,
     "valor_total": 0.0,
     "valor_promedio": 0.0,
-    "sector": "Transporte"
-  },
-  {
-    "nombre_entidad": "INSTITUCION ETNOEDUCATIVA TECNICA NASAWE'SX FI'ZÑI.",
-    "total_contratos": 1,
-    "valor_total": 0.0,
-    "valor_promedio": 0.0,
-    "sector": "Educación Nacional"
-  },
-  {
-    "nombre_entidad": "JEFATURA DE ESTADO MAYOR NAVAL DE APOYO A LA FUERZA",
-    "total_contratos": 2,
-    "valor_total": 0.0,
-    "valor_promedio": 0.0,
-    "sector": "defensa"
-  },
-  {
-    "nombre_entidad": "PATRIMONIO AUTONOMO FONDO MILAGRO",
-    "total_contratos": 1,
-    "valor_total": 0.0,
-    "valor_promedio": 0.0,
-    "sector": "Hacienda y Crédito Público"
-  },
-  {
-    "nombre_entidad": "CORPORACIÓN DE FERIAS Y EXPOSICIONES DE FERIAS AGROPECUARIAS DE CÓRDOBA – CORFEXACOR",
-    "total_contratos": 1,
-    "valor_total": 0.0,
-    "valor_promedio": 0.0,
-    "sector": "agricultura"
+    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "SEGUNDO COMANDO ARMADA NACIONAL",
@@ -29750,11 +29694,25 @@
     "sector": "defensa"
   },
   {
-    "nombre_entidad": "GOBERNACIÓN DE CUNDINAMARCA - DESPACHO DEL GOBERNADOR",
-    "total_contratos": 3,
+    "nombre_entidad": "INSTITUCION EDUCATIVA RURAL MARÍA AUXILIADORA DE CUESTECITA",
+    "total_contratos": 1,
     "valor_total": 0.0,
     "valor_promedio": 0.0,
-    "sector": "No aplica/No pertenece"
+    "sector": "Educación Nacional"
+  },
+  {
+    "nombre_entidad": "INSTITUCION EDUCATVA ANTONIO NARIÑO / SARAVENA",
+    "total_contratos": 1,
+    "valor_total": 0.0,
+    "valor_promedio": 0.0,
+    "sector": "Educación Nacional"
+  },
+  {
+    "nombre_entidad": "INSTITUCION ETNOEDUCATIVA TECNICA NASAWE'SX FI'ZÑI.",
+    "total_contratos": 1,
+    "valor_total": 0.0,
+    "valor_promedio": 0.0,
+    "sector": "Educación Nacional"
   },
   {
     "nombre_entidad": "FEDERACION NACIONAL DE DEPARTAMENTOS1",
@@ -29764,6 +29722,34 @@
     "sector": "No aplica/No pertenece"
   },
   {
+    "nombre_entidad": "INSTITUCION EDUCATIVA TIERRA SECA DE FORTUL",
+    "total_contratos": 1,
+    "valor_total": 0.0,
+    "valor_promedio": 0.0,
+    "sector": "Educación Nacional"
+  },
+  {
+    "nombre_entidad": "PATRIMONIO AUTONOMO FONDO MILAGRO",
+    "total_contratos": 1,
+    "valor_total": 0.0,
+    "valor_promedio": 0.0,
+    "sector": "Hacienda y Crédito Público"
+  },
+  {
+    "nombre_entidad": "JEFATURA DE ESTADO MAYOR NAVAL DE APOYO A LA FUERZA",
+    "total_contratos": 2,
+    "valor_total": 0.0,
+    "valor_promedio": 0.0,
+    "sector": "defensa"
+  },
+  {
+    "nombre_entidad": "INSTITUCIÓN EDUCATIVA ALTO CITACÁ",
+    "total_contratos": 1,
+    "valor_total": 0.0,
+    "valor_promedio": 0.0,
+    "sector": "Educación Nacional"
+  },
+  {
     "nombre_entidad": "INDUSTRIA MILITAR",
     "total_contratos": 1,
     "valor_total": 0.0,
@@ -29771,25 +29757,18 @@
     "sector": "defensa"
   },
   {
-    "nombre_entidad": "INSTITUCION EDUCATIVA RURAL MARÍA AUXILIADORA DE CUESTECITA",
+    "nombre_entidad": "CORPORACIÓN DE FERIAS Y EXPOSICIONES DE FERIAS AGROPECUARIAS DE CÓRDOBA – CORFEXACOR",
     "total_contratos": 1,
     "valor_total": 0.0,
     "valor_promedio": 0.0,
-    "sector": "Educación Nacional"
+    "sector": "agricultura"
   },
   {
-    "nombre_entidad": "EMPRESA DE ACUEDUCTO Y ALCANTARILLADO DE PEREIRA S.A.S. E.S.P.",
+    "nombre_entidad": "AGENCIA NACIONAL DE INFRAESTRUCTURA - ANI",
     "total_contratos": 1,
     "valor_total": 0.0,
     "valor_promedio": 0.0,
-    "sector": "No aplica/No pertenece"
-  },
-  {
-    "nombre_entidad": "ELECTRIFICADORA DE SANTANDER SA ESP",
-    "total_contratos": 1,
-    "valor_total": 0.0,
-    "valor_promedio": 0.0,
-    "sector": "Minas y Energía"
+    "sector": "Transporte"
   },
   {
     "nombre_entidad": "UNIVERSIDAD DE SUCRE",
@@ -29797,6 +29776,13 @@
     "valor_total": 0.0,
     "valor_promedio": 0.0,
     "sector": "Educación Nacional"
+  },
+  {
+    "nombre_entidad": "ALCALDIA DE PUERTO LEGUÍZAMO++",
+    "total_contratos": 1,
+    "valor_total": 0.0,
+    "valor_promedio": 0.0,
+    "sector": "No aplica/No pertenece"
   },
   {
     "nombre_entidad": "UNIVERSIDAD MILITAR NUEVA GRANADA**",
