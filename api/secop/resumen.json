@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-31T07:51:27.386337+00:00",
+  "generado_en": "2026-12-31T16:08:23.123079+00:00",
   "fuente": {
     "dataset": "jbjy-vk9h",
     "dominio": "www.datos.gov.co",
@@ -7,22 +7,22 @@
   },
   "muestra": {
     "ingeridos_esta_corrida": 20000,
-    "acumulados_total": 477767,
-    "nuevos_o_actualizados_esta_corrida": 0,
-    "aptos_modelo": 444996,
-    "entidades_distintas": 4313,
-    "valor_total_acumulado_cop": 497091345686133.9,
+    "acumulados_total": 478442,
+    "nuevos_o_actualizados_esta_corrida": 675,
+    "aptos_modelo": 445654,
+    "entidades_distintas": 4319,
+    "valor_total_acumulado_cop": 497476173292596.75,
     "sectores_distintos": 25,
     "fecha_firma_min": "2015-07-07",
-    "fecha_firma_max": "2026-12-27"
+    "fecha_firma_max": "2026-12-28"
   },
   "modelo": {
     "algoritmo": "IsolationForest",
-    "anomalias_detectadas": 22250,
-    "red_flags": 1603
+    "anomalias_detectadas": 22283,
+    "red_flags": 1607
   },
   "red_flags_resumen": {
-    "valor_total_cop": 22704897661644.33,
-    "desviacion_promedio_dias": 990.7673112913287
+    "valor_total_cop": 22788474325820.332,
+    "desviacion_promedio_dias": 989.5264467952707
   }
 }
